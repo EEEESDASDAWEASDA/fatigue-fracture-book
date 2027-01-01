@@ -202,8 +202,12 @@
         const target = resolvePath(file, path);
         if (/\.md$/i.test(target)) {
           a.setAttribute("href", link(state.bookId, target, anchor));
-          if (/^\d{1,3}$/.test(a.textContent.trim())) {   // 纯数字的链接是文献编号，排成上标 [12]，鼠标停上去显示题目
+          // 文献引用有两种写法：纯编号“12”排成上标 [12]；带页码图号的“01，图 6、10”排成行内小字 [01，图 6、10]。
+          // 两种都加方括号，相邻的几条引用才不会连成一串；鼠标停上去显示文献题目。
+          const citeText = a.textContent.trim();
+          if (/^\d{1,3}(?:\s*[，,；;]\s*\S.*)?$/.test(citeText)) {
             a.classList.add("cite");
+            if (!/^\d{1,3}$/.test(citeText)) a.classList.add("cite-loc");
             const heading = anchor && (state.book.chapterText[target] || "").match(new RegExp("^#{1,6}[ \\t]+(.*?)[ \\t]*\\{#" + anchor + "\\}", "m"));
             if (heading) a.title = heading[1].replace(/[*_`]/g, "");
           }

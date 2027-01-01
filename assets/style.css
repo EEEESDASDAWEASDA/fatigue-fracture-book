@@ -135,6 +135,7 @@ article a { text-decoration: underline; text-decoration-color: color-mix(in srgb
 article a.ext::after { content: "↗"; font-size: .75em; margin-left: 1px; color: var(--ink-3); }
 article a.cite { font-family: var(--sans); font-size: .7em; vertical-align: super; line-height: 0; text-decoration: none; margin: 0 .08em; }
 article a.cite::before { content: "["; } article a.cite::after { content: "]"; }
+article a.cite.cite-loc { font-size: .8em; vertical-align: baseline; line-height: inherit; }
 .h-anchor { margin-left: .4em; color: var(--ink-3); opacity: 0; text-decoration: none !important; font-weight: 400; }
 article h2:hover .h-anchor, article h3:hover .h-anchor { opacity: 1; }
 
