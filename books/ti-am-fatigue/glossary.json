@@ -1,0 +1,1641 @@
+[
+  {
+    "term": "原子",
+    "aliases": [
+      "atom"
+    ],
+    "symbol": "",
+    "short": "组成金属的微小建筑块。",
+    "chapter": "chapters/01-metal.md#grain"
+  },
+  {
+    "term": "晶体",
+    "aliases": [
+      "crystal"
+    ],
+    "symbol": "",
+    "short": "内部粒子按有规律的格架重复排列的固体。",
+    "chapter": "chapters/01-metal.md#grain"
+  },
+  {
+    "term": "晶格",
+    "aliases": [
+      "lattice"
+    ],
+    "symbol": "",
+    "short": "描述晶体重复排列的空间格架。",
+    "chapter": "chapters/01-metal.md#grain"
+  },
+  {
+    "term": "晶粒",
+    "aliases": [
+      "grain"
+    ],
+    "symbol": "",
+    "short": "像广场上一块砖缝朝向基本一致的区域。",
+    "chapter": "chapters/01-metal.md#grain"
+  },
+  {
+    "term": "晶界",
+    "aliases": [
+      "grain boundary"
+    ],
+    "symbol": "",
+    "short": "相邻两块晶粒之间，原子排列需要过渡的地方。",
+    "chapter": "chapters/01-metal.md#grain"
+  },
+  {
+    "term": "晶体取向",
+    "aliases": [
+      "晶粒取向",
+      "晶格取向",
+      "crystallographic orientation"
+    ],
+    "symbol": "",
+    "short": "一块晶体内部的格架，相对于试样各个方向怎样摆放。",
+    "chapter": "chapters/01-metal.md#grain"
+  },
+  {
+    "term": "相",
+    "aliases": [
+      "phase"
+    ],
+    "symbol": "",
+    "short": "材料内结构和性质相对均一、能和另一部分区分开的状态。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "相界",
+    "aliases": [
+      "相界面",
+      "phase boundary",
+      "α/β 相界"
+    ],
+    "symbol": "",
+    "short": "两种不同结构或成分状态相遇的边界。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "相变",
+    "aliases": [
+      "phase transformation"
+    ],
+    "symbol": "",
+    "short": "材料内部从一种状态转成另一种状态的过程。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "密排六方",
+    "aliases": [
+      "密排六方结构",
+      "HCP",
+      "hexagonal close-packed"
+    ],
+    "symbol": "",
+    "short": "像橘子一层层错开密排，每隔一层重复一回。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "体心立方",
+    "aliases": [
+      "体心立方结构",
+      "BCC",
+      "body-centred cubic"
+    ],
+    "symbol": "",
+    "short": "重复的小立方盒里，八个角和中心都有原子位置。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "α 相",
+    "aliases": [
+      "α相",
+      "alpha phase"
+    ],
+    "symbol": "α",
+    "short": "钛合金里按六方方式紧密堆排的普通钛基相。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "β 相",
+    "aliases": [
+      "β相",
+      "beta phase"
+    ],
+    "symbol": "β",
+    "short": "钛合金里按八个角加一个中心的立方格架排列的相。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "钛合金",
+    "aliases": [
+      "titanium alloy"
+    ],
+    "symbol": "",
+    "short": "以钛为主要成分，加入其他元素来调整性能的金属材料。",
+    "chapter": "chapters/01-metal.md#phase"
+  },
+  {
+    "term": "织构",
+    "aliases": [
+      "晶体学织构",
+      "crystallographic texture"
+    ],
+    "symbol": "",
+    "short": "一群晶粒的格架朝向是否偏爱某些方向。",
+    "chapter": "chapters/01-metal.md#texture"
+  },
+  {
+    "term": "微织构",
+    "aliases": [
+      "microtexture"
+    ],
+    "symbol": "",
+    "short": "小片区域内晶体朝向的分布和彼此的空间关系。同一区域可以偏爱好几个方向。",
+    "chapter": "chapters/01-metal.md#texture"
+  },
+  {
+    "term": "各向异性",
+    "aliases": [
+      "anisotropy"
+    ],
+    "symbol": "",
+    "short": "换个方向拉或让裂纹换个方向走，表现也会不同。",
+    "chapter": "chapters/01-metal.md#texture"
+  },
+  {
+    "term": "各向同性",
+    "aliases": [
+      "isotropy"
+    ],
+    "symbol": "",
+    "short": "在所讨论的尺度和条件下，换方向表现仍一样。",
+    "chapter": "chapters/01-metal.md#texture"
+  },
+  {
+    "term": "微米",
+    "aliases": [
+      "micrometre"
+    ],
+    "symbol": "μm",
+    "short": "一毫米的千分之一。",
+    "chapter": "chapters/01-metal.md#scale"
+  },
+  {
+    "term": "纳米",
+    "aliases": [
+      "nanometre"
+    ],
+    "symbol": "nm",
+    "short": "一微米的千分之一。",
+    "chapter": "chapters/01-metal.md#scale"
+  },
+  {
+    "term": "比例尺",
+    "aliases": [
+      "scale bar"
+    ],
+    "symbol": "",
+    "short": "照片上表示实际长度的小横杆，用它把图上距离换成实物尺寸。",
+    "chapter": "chapters/01-metal.md#scale"
+  },
+  {
+    "term": "牌号",
+    "aliases": [
+      "合金牌号",
+      "alloy designation"
+    ],
+    "symbol": "",
+    "short": "一种材料的标准名称，不能独自说明它后来怎样加热或冷却。",
+    "chapter": "chapters/02-printing.md#grades"
+  },
+  {
+    "term": "TA15",
+    "aliases": [
+      "Ti-6.5Al-2Zr-1Mo-1V",
+      "Ti-6.5Al-2Zr-Mo-V"
+    ],
+    "symbol": "",
+    "short": "以六方排列的钛基相为主，王晓波两篇研究所用的近 α 钛合金体系。",
+    "chapter": "chapters/02-printing.md#grades"
+  },
+  {
+    "term": "TC4",
+    "aliases": [
+      "Ti-6Al-4V",
+      "Ti6Al4V",
+      "Ti64"
+    ],
+    "symbol": "",
+    "short": "以钛为主，名义上约含百分之六铝和百分之四钒的合金。",
+    "chapter": "chapters/02-printing.md#grades"
+  },
+  {
+    "term": "TC11",
+    "aliases": [
+      "Ti-6.5Al-3.5Mo-1.5Zr-0.3Si"
+    ],
+    "symbol": "",
+    "short": "含铝、钼、锆、硅的钛合金，常用来研究片层方向的影响。",
+    "chapter": "chapters/02-printing.md#grades"
+  },
+  {
+    "term": "增材制造",
+    "aliases": [
+      "Additive Manufacturing"
+    ],
+    "symbol": "AM",
+    "short": "按设计一层层添料，把零件做出来。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "熔池",
+    "aliases": [
+      "melt pool"
+    ],
+    "symbol": "",
+    "short": "热源附近暂时熔成液体的那一小汪材料。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "定向能量沉积",
+    "aliases": [
+      "DED",
+      "Directed Energy Deposition",
+      "L-DED",
+      "LDED"
+    ],
+    "symbol": "",
+    "short": "把粉末或金属丝送到正在加热熔化的位置，边送边长。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "激光粉末床熔融",
+    "aliases": [
+      "LPBF",
+      "L-PBF",
+      "laser powder bed fusion"
+    ],
+    "symbol": "",
+    "short": "先铺一层金属粉，再用激光按图形逐处熔化。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "选区激光熔化",
+    "aliases": [
+      "SLM",
+      "Selective Laser Melting"
+    ],
+    "symbol": "",
+    "short": "在铺好的粉末上选定位置用激光熔化，常见旧名称。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "电子束粉床熔融",
+    "aliases": [
+      "EB-PBF"
+    ],
+    "symbol": "",
+    "short": "先铺粉，再用电子束按指定图案熔化。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "电弧增材",
+    "aliases": [
+      "电弧增材制造",
+      "WAAM",
+      "Wire Arc Additive Manufacturing"
+    ],
+    "symbol": "",
+    "short": "用高温电弧熔化送来的金属丝，像堆焊那样一层层长高。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "成形方向",
+    "aliases": [
+      "沉积方向",
+      "堆高方向",
+      "build direction"
+    ],
+    "symbol": "",
+    "short": "零件一层层堆高时由底到顶的方向。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "柱状晶",
+    "aliases": [
+      "columnar grain"
+    ],
+    "symbol": "",
+    "short": "形状像长柱的晶粒，横切和纵切看起来会很不一样。",
+    "chapter": "chapters/02-printing.md#columns"
+  },
+  {
+    "term": "原始 β 柱状晶",
+    "aliases": [
+      "原始β柱状晶",
+      "原始 β 晶粒",
+      "prior beta grain"
+    ],
+    "symbol": "",
+    "short": "高温时形成的长柱形晶粒，冷下来后内部还会分成许多片层。",
+    "chapter": "chapters/02-printing.md#columns"
+  },
+  {
+    "term": "外延生长",
+    "aliases": [
+      "epitaxial growth"
+    ],
+    "symbol": "",
+    "short": "新凝固的晶体顺着底下已有的原子格架继续生长。",
+    "chapter": "chapters/02-printing.md#columns"
+  },
+  {
+    "term": "α 片层",
+    "aliases": [
+      "α片层",
+      "alpha lamella",
+      "alpha lath"
+    ],
+    "symbol": "",
+    "short": "组织里薄片状的六方钛基相，像一张薄纸。",
+    "chapter": "chapters/02-printing.md#laths"
+  },
+  {
+    "term": "片层集束",
+    "aliases": [
+      "α 片层集束",
+      "α 集束",
+      "colony"
+    ],
+    "symbol": "",
+    "short": "相近朝向的一簇薄片，像一沓摆向相近的纸。",
+    "chapter": "chapters/02-printing.md#laths"
+  },
+  {
+    "term": "网篮组织",
+    "aliases": [
+      "basketweave"
+    ],
+    "symbol": "",
+    "short": "许多组细片彼此穿插，看着像编篮子的篾条。",
+    "chapter": "chapters/02-printing.md#laths"
+  },
+  {
+    "term": "晶界 α",
+    "aliases": [
+      "晶界α",
+      "grain boundary alpha"
+    ],
+    "symbol": "",
+    "short": "沿着高温晶粒边界形成的六方钛基相。",
+    "chapter": "chapters/02-printing.md#laths"
+  },
+  {
+    "term": "α 变体",
+    "aliases": [
+      "α变体",
+      "alpha variant"
+    ],
+    "symbol": "",
+    "short": "同一个高温母晶变成低温晶体时，允许出现的不同朝向。",
+    "chapter": "chapters/02-printing.md#laths"
+  },
+  {
+    "term": "α′ 马氏体",
+    "aliases": [
+      "α′马氏体",
+      "马氏体",
+      "alpha prime"
+    ],
+    "symbol": "α′",
+    "short": "某些钛合金快速冷却时，原子来不及长距离迁移而形成的一种组织。",
+    "chapter": "chapters/02-printing.md#laths"
+  },
+  {
+    "term": "孔隙",
+    "aliases": [
+      "气孔",
+      "pore",
+      "porosity"
+    ],
+    "symbol": "",
+    "short": "材料中的小空穴。气体被困是其中一种成因。",
+    "chapter": "chapters/02-printing.md#defects"
+  },
+  {
+    "term": "未熔合缺陷",
+    "aliases": [
+      "未熔合",
+      "LOF",
+      "lack of fusion"
+    ],
+    "symbol": "",
+    "short": "金属局部没熔接好，留下像没粘牢的纸层一样的缝。",
+    "chapter": "chapters/02-printing.md#defects"
+  },
+  {
+    "term": "热处理",
+    "aliases": [
+      "heat treatment"
+    ],
+    "symbol": "",
+    "short": "按照计划加热、保温、冷却，以改变内部状态。",
+    "chapter": "chapters/02-printing.md#defects"
+  },
+  {
+    "term": "退火",
+    "aliases": [
+      "annealing"
+    ],
+    "symbol": "",
+    "short": "按规定加热再冷却，改变组织或减小材料内部原有拉扯的一类处理。",
+    "chapter": "chapters/02-printing.md#defects"
+  },
+  {
+    "term": "热等静压",
+    "aliases": [
+      "HIP",
+      "Hot Isostatic Pressing"
+    ],
+    "symbol": "",
+    "short": "在高温下从各方向施加气体压力，有助于压小某些封闭孔。",
+    "chapter": "chapters/02-printing.md#defects"
+  },
+  {
+    "term": "残余应力",
+    "aliases": [
+      "residual stress"
+    ],
+    "symbol": "",
+    "short": "撤去外力后，材料内部各处仍彼此拉扯或挤压。",
+    "chapter": "chapters/02-printing.md#defects"
+  },
+  {
+    "term": "载荷",
+    "aliases": [
+      "load"
+    ],
+    "symbol": "F",
+    "short": "试验机或外界施加在试样上的力。",
+    "chapter": "chapters/03-slip.md#stress"
+  },
+  {
+    "term": "应力",
+    "aliases": [
+      "工程拉应力",
+      "名义应力",
+      "stress"
+    ],
+    "symbol": "σ",
+    "short": "单位面积上承担的力。整根试棒的平均值和孔边的值可能不同。",
+    "chapter": "chapters/03-slip.md#stress"
+  },
+  {
+    "term": "兆帕",
+    "aliases": [
+      "MPa"
+    ],
+    "symbol": "",
+    "short": "应力单位，一个兆帕相当于每平方毫米承受一牛顿。",
+    "chapter": "chapters/03-slip.md#stress"
+  },
+  {
+    "term": "应变",
+    "aliases": [
+      "工程应变",
+      "strain"
+    ],
+    "symbol": "ε",
+    "short": "相对原长的变化程度，常写成百分比。",
+    "chapter": "chapters/03-slip.md#strain"
+  },
+  {
+    "term": "弹性",
+    "aliases": [
+      "弹性变形",
+      "elasticity"
+    ],
+    "symbol": "",
+    "short": "去掉外力后能恢复原状的那部分变形。",
+    "chapter": "chapters/03-slip.md#strain"
+  },
+  {
+    "term": "塑性",
+    "aliases": [
+      "塑性变形",
+      "plasticity"
+    ],
+    "symbol": "",
+    "short": "去掉外力仍留下永久变化的性质。",
+    "chapter": "chapters/03-slip.md#strain"
+  },
+  {
+    "term": "屈服",
+    "aliases": [
+      "yielding"
+    ],
+    "symbol": "",
+    "short": "开始出现可辨的永久变形。",
+    "chapter": "chapters/03-slip.md#strain"
+  },
+  {
+    "term": "线弹性",
+    "aliases": [
+      "linear elasticity"
+    ],
+    "symbol": "",
+    "short": "在一定范围内，变形与受力成比例且能恢复的近似。",
+    "chapter": "chapters/03-slip.md#strain"
+  },
+  {
+    "term": "剪应力",
+    "aliases": [
+      "shear stress"
+    ],
+    "symbol": "τ",
+    "short": "沿着一个面推着材料互相错动的单位面积受力。",
+    "chapter": "chapters/03-slip.md#dislocation"
+  },
+  {
+    "term": "滑移",
+    "aliases": [
+      "slip"
+    ],
+    "symbol": "",
+    "short": "晶体内部沿特定面和方向发生微小的永久错动。",
+    "chapter": "chapters/03-slip.md#dislocation"
+  },
+  {
+    "term": "滑移面",
+    "aliases": [
+      "slip plane"
+    ],
+    "symbol": "",
+    "short": "晶格中发生错动的那一类面。",
+    "chapter": "chapters/03-slip.md#dislocation"
+  },
+  {
+    "term": "滑移方向",
+    "aliases": [
+      "slip direction"
+    ],
+    "symbol": "",
+    "short": "在发生错动的面上，原子层沿哪个方向错开。",
+    "chapter": "chapters/03-slip.md#dislocation"
+  },
+  {
+    "term": "滑移系",
+    "aliases": [
+      "滑移系统",
+      "slip system"
+    ],
+    "symbol": "",
+    "short": "一个可以滑动的面和这个面上的一个滑动方向的组合。",
+    "chapter": "chapters/03-slip.md#dislocation"
+  },
+  {
+    "term": "位错",
+    "aliases": [
+      "dislocation"
+    ],
+    "symbol": "",
+    "short": "晶格里排不齐的一条线。它像地毯褶子一样移过时能留下错动。",
+    "chapter": "chapters/03-slip.md#dislocation"
+  },
+  {
+    "term": "基面滑移",
+    "aliases": [
+      "basal slip"
+    ],
+    "symbol": "",
+    "short": "可以想象成沿六棱柱的底面发生错动。",
+    "chapter": "chapters/03-slip.md#planes"
+  },
+  {
+    "term": "柱面滑移",
+    "aliases": [
+      "prismatic slip"
+    ],
+    "symbol": "",
+    "short": "可以想象成沿六棱柱的侧面发生错动。",
+    "chapter": "chapters/03-slip.md#planes"
+  },
+  {
+    "term": "锥面滑移",
+    "aliases": [
+      "pyramidal slip"
+    ],
+    "symbol": "",
+    "short": "可以想象成沿六棱柱上倾斜的坡面发生错动。",
+    "chapter": "chapters/03-slip.md#planes"
+  },
+  {
+    "term": "施密德因子",
+    "aliases": [
+      "Schmid factor"
+    ],
+    "symbol": "m_s",
+    "short": "单轴拉伸时，有多少比例的拉应力能在指定面上沿指定方向推动滑移，取决于角度。",
+    "chapter": "chapters/03-slip.md#schmid"
+  },
+  {
+    "term": "分解剪应力",
+    "aliases": [
+      "resolved shear stress"
+    ],
+    "symbol": "τ",
+    "short": "把受力分到指定面和滑动方向后，真正能推着它滑的那一部分。",
+    "chapter": "chapters/03-slip.md#schmid"
+  },
+  {
+    "term": "临界分解剪应力",
+    "aliases": [
+      "CRSS"
+    ],
+    "symbol": "",
+    "short": "某套滑动方式开始活动时所需的推动强度。",
+    "chapter": "chapters/03-slip.md#schmid"
+  },
+  {
+    "term": "疲劳",
+    "aliases": [
+      "金属疲劳",
+      "fatigue"
+    ],
+    "symbol": "",
+    "short": "反复受力，局部损伤一点点积累的过程。",
+    "chapter": "chapters/04-cycles.md#fatigue"
+  },
+  {
+    "term": "疲劳寿命",
+    "aliases": [
+      "fatigue life"
+    ],
+    "symbol": "",
+    "short": "从开始反复加载到达到约定失效条件经历的循环数。",
+    "chapter": "chapters/04-cycles.md#fatigue"
+  },
+  {
+    "term": "裂纹萌生",
+    "aliases": [
+      "起裂",
+      "crack initiation"
+    ],
+    "symbol": "",
+    "short": "从局部损伤逐渐出现小裂缝的过程。",
+    "chapter": "chapters/04-cycles.md#fatigue"
+  },
+  {
+    "term": "裂纹扩展",
+    "aliases": [
+      "疲劳裂纹扩展",
+      "FCG",
+      "crack growth"
+    ],
+    "symbol": "",
+    "short": "已有的裂缝继续长大。",
+    "chapter": "chapters/04-cycles.md#fatigue"
+  },
+  {
+    "term": "循环载荷",
+    "aliases": [
+      "cyclic loading"
+    ],
+    "symbol": "",
+    "short": "一轮又一轮施加、减小或改变方向的外力。",
+    "chapter": "chapters/04-cycles.md#ratio"
+  },
+  {
+    "term": "循环次数",
+    "aliases": [
+      "循环数",
+      "cycles"
+    ],
+    "symbol": "N",
+    "short": "从开始到现在，完整重复了多少轮。",
+    "chapter": "chapters/04-cycles.md#ratio"
+  },
+  {
+    "term": "应力比",
+    "aliases": [
+      "stress ratio"
+    ],
+    "symbol": "R",
+    "short": "一轮最低应力除以最高应力，注意受压时用负号。",
+    "chapter": "chapters/04-cycles.md#ratio"
+  },
+  {
+    "term": "应力幅",
+    "aliases": [
+      "stress amplitude"
+    ],
+    "symbol": "σ_a",
+    "short": "一轮最高与最低之差的一半。",
+    "chapter": "chapters/04-cycles.md#ratio"
+  },
+  {
+    "term": "应力范围",
+    "aliases": [
+      "stress range"
+    ],
+    "symbol": "Δσ",
+    "short": "一轮最高与最低应力相差多少。",
+    "chapter": "chapters/04-cycles.md#ratio"
+  },
+  {
+    "term": "载荷谱",
+    "aliases": [
+      "loading spectrum"
+    ],
+    "symbol": "",
+    "short": "每轮载荷的高低、出现顺序和次数记录。",
+    "chapter": "chapters/04-cycles.md#ratio"
+  },
+  {
+    "term": "恒幅",
+    "aliases": [
+      "恒幅加载",
+      "constant amplitude"
+    ],
+    "symbol": "",
+    "short": "本书里指每轮最高和最低应力保持不变。",
+    "chapter": "chapters/04-cycles.md#marker"
+  },
+  {
+    "term": "变幅",
+    "aliases": [
+      "变幅加载",
+      "variable amplitude"
+    ],
+    "symbol": "",
+    "short": "每轮载荷的高低随加载程序改变。",
+    "chapter": "chapters/04-cycles.md#marker"
+  },
+  {
+    "term": "过载",
+    "aliases": [
+      "overload"
+    ],
+    "symbol": "",
+    "short": "比平常峰值高出一截的一次或一组载荷。",
+    "chapter": "chapters/04-cycles.md#marker"
+  },
+  {
+    "term": "标记载荷法",
+    "aliases": [
+      "标记载荷",
+      "marker load method"
+    ],
+    "symbol": "",
+    "short": "按计划改变一组载荷，例如抬高谷值，让断口留下当时裂纹走到哪里的痕迹。",
+    "chapter": "chapters/04-cycles.md#marker"
+  },
+  {
+    "term": "断口",
+    "aliases": [
+      "断裂面",
+      "fracture surface"
+    ],
+    "symbol": "",
+    "short": "材料断开后露出来的那一面。",
+    "chapter": "chapters/05-surface.md#origin"
+  },
+  {
+    "term": "裂纹源",
+    "aliases": [
+      "起裂源",
+      "crack origin"
+    ],
+    "symbol": "",
+    "short": "最早长出裂缝的地方，可能不止一处。",
+    "chapter": "chapters/05-surface.md#origin"
+  },
+  {
+    "term": "裂尖",
+    "aliases": [
+      "裂纹尖端",
+      "crack tip"
+    ],
+    "symbol": "",
+    "short": "从一个切面看，裂缝结束的尖端。",
+    "chapter": "chapters/05-surface.md#origin"
+  },
+  {
+    "term": "裂纹前缘",
+    "aliases": [
+      "前缘",
+      "crack front"
+    ],
+    "symbol": "",
+    "short": "已经裂开与尚未裂开的材料之间的一条边界。",
+    "chapter": "chapters/05-surface.md#origin"
+  },
+  {
+    "term": "海滩纹",
+    "aliases": [
+      "贝壳纹",
+      "beach marks"
+    ],
+    "symbol": "",
+    "short": "断面上能提示不同时期裂纹位置的弧线，一道间隔可能包含许多轮加载。",
+    "chapter": "chapters/05-surface.md#marks"
+  },
+  {
+    "term": "标记带",
+    "aliases": [
+      "标记线",
+      "marker band"
+    ],
+    "symbol": "",
+    "short": "特定加载过程可能留下的带状痕迹。量距离时先选同一侧的边。",
+    "chapter": "chapters/05-surface.md#marks"
+  },
+  {
+    "term": "疲劳条带",
+    "aliases": [
+      "疲劳条纹",
+      "fatigue striations"
+    ],
+    "symbol": "",
+    "short": "放大才容易看见的细纹，需要验证能不能按一条一轮计数。",
+    "chapter": "chapters/05-surface.md#marks"
+  },
+  {
+    "term": "放射纹",
+    "aliases": [
+      "放射状纹路",
+      "radial marks"
+    ],
+    "symbol": "",
+    "short": "像车轮辐条那样从起裂区向外散开的纹路。与横着排开的显微细条带要分开看。",
+    "chapter": "chapters/05-surface.md#marks"
+  },
+  {
+    "term": "鱼眼区",
+    "aliases": [
+      "鱼眼",
+      "fish-eye"
+    ],
+    "symbol": "",
+    "short": "内部起裂点周围的一片近圆形区域，外边界未必对应一次加载事件。",
+    "chapter": "chapters/05-surface.md#marks"
+  },
+  {
+    "term": "短裂纹",
+    "aliases": [
+      "小裂纹",
+      "short crack"
+    ],
+    "symbol": "",
+    "short": "相对周围组织或变形范围很短，或尺寸本身很小的裂纹。",
+    "chapter": "chapters/05-surface.md#short"
+  },
+  {
+    "term": "长裂纹",
+    "aliases": [
+      "long crack"
+    ],
+    "symbol": "",
+    "short": "与有关的组织和变形范围相比足够长，可尝试用整体规律描述的裂纹。",
+    "chapter": "chapters/05-surface.md#short"
+  },
+  {
+    "term": "断口小平面",
+    "aliases": [
+      "小平面",
+      "facet"
+    ],
+    "symbol": "",
+    "short": "断面上像小镜片一样较平整的一小块。亮度不能直接告诉你晶体朝向。",
+    "chapter": "chapters/05-surface.md#short"
+  },
+  {
+    "term": "应力集中",
+    "aliases": [
+      "stress concentration"
+    ],
+    "symbol": "",
+    "short": "孔边、缺口或裂缝附近的局部应力高于远处的现象。",
+    "chapter": "chapters/06-intensity.md#intensity"
+  },
+  {
+    "term": "应力强度因子",
+    "aliases": [
+      "Stress Intensity Factor",
+      "SIF"
+    ],
+    "symbol": "K",
+    "short": "描述尖裂纹边缘附近应力场有多强的量，取决于载荷和几何。",
+    "chapter": "chapters/06-intensity.md#intensity"
+  },
+  {
+    "term": "张开型",
+    "aliases": [
+      "I 型",
+      "Ⅰ 型",
+      "Mode I",
+      "K_I"
+    ],
+    "symbol": "K_I",
+    "short": "裂纹两面垂直于当地裂纹面分开，对应第一种开裂方式。",
+    "chapter": "chapters/06-intensity.md#modes"
+  },
+  {
+    "term": "面内滑移型",
+    "aliases": [
+      "II 型",
+      "Ⅱ 型",
+      "Mode II",
+      "K_II"
+    ],
+    "symbol": "K_II",
+    "short": "裂纹两面在面内沿着垂直于前缘的方向错开。",
+    "chapter": "chapters/06-intensity.md#modes"
+  },
+  {
+    "term": "撕裂型",
+    "aliases": [
+      "III 型",
+      "Ⅲ 型",
+      "Mode III",
+      "面外撕裂",
+      "K_III"
+    ],
+    "symbol": "K_III",
+    "short": "裂纹两面沿前缘方向互相错动。",
+    "chapter": "chapters/06-intensity.md#modes"
+  },
+  {
+    "term": "混合型开裂",
+    "aliases": [
+      "混合型",
+      "mixed mode"
+    ],
+    "symbol": "",
+    "short": "局部同时出现几种张开和错动。",
+    "chapter": "chapters/06-intensity.md#modes"
+  },
+  {
+    "term": "几何修正系数",
+    "aliases": [
+      "geometry factor"
+    ],
+    "symbol": "Y",
+    "short": "把形状、位置、试样大小和加载方式影响纳入计算的系数。",
+    "chapter": "chapters/06-intensity.md#geometry"
+  },
+  {
+    "term": "裂尖塑性区",
+    "aliases": [
+      "塑性区",
+      "plastic zone"
+    ],
+    "symbol": "",
+    "short": "紧挨裂尖、已产生永久变形的小区域。",
+    "chapter": "chapters/06-intensity.md#field"
+  },
+  {
+    "term": "循环塑性区",
+    "aliases": [
+      "cyclic plastic zone"
+    ],
+    "symbol": "",
+    "short": "重复加载中，在裂尖附近来回发生塑性变化的区域。",
+    "chapter": "chapters/06-intensity.md#field"
+  },
+  {
+    "term": "弧长",
+    "aliases": [
+      "arc length"
+    ],
+    "symbol": "s",
+    "short": "从选定起点沿着曲线走过的距离。",
+    "chapter": "chapters/06-intensity.md#along"
+  },
+  {
+    "term": "最大应力强度因子",
+    "aliases": [
+      "峰值应力强度因子",
+      "Kmax",
+      "K_max"
+    ],
+    "symbol": "K_max",
+    "short": "在同一点同一循环中，裂尖受力强度的最大值。",
+    "chapter": "chapters/07-growth.md#delta"
+  },
+  {
+    "term": "最小应力强度因子",
+    "aliases": [
+      "Kmin",
+      "K_min"
+    ],
+    "symbol": "K_min",
+    "short": "在同一点同一循环中，按约定口径计算的最小值。",
+    "chapter": "chapters/07-growth.md#delta"
+  },
+  {
+    "term": "应力强度因子范围",
+    "aliases": [
+      "ΔK",
+      "应力强度因子幅",
+      "stress intensity factor range"
+    ],
+    "symbol": "ΔK",
+    "short": "在同一点一轮加载中，裂尖受力强度的峰谷之差。遇到受压要先确认口径。",
+    "chapter": "chapters/07-growth.md#delta"
+  },
+  {
+    "term": "裂纹闭合",
+    "aliases": [
+      "闭合",
+      "crack closure"
+    ],
+    "symbol": "",
+    "short": "外力还没有完全卸掉，已分开的断面局部就先碰在了一起。",
+    "chapter": "chapters/07-growth.md#closure"
+  },
+  {
+    "term": "粗糙度诱导闭合",
+    "aliases": [
+      "粗糙度诱导裂纹闭合",
+      "RICC"
+    ],
+    "symbol": "",
+    "short": "裂面高低不平且略有错位，卸载时凸起先碰到对面。",
+    "chapter": "chapters/07-growth.md#closure"
+  },
+  {
+    "term": "塑性诱导闭合",
+    "aliases": [
+      "塑性诱导裂纹闭合"
+    ],
+    "symbol": "",
+    "short": "裂尖过去后留下的永久变形使裂面提前接触。",
+    "chapter": "chapters/07-growth.md#closure"
+  },
+  {
+    "term": "开口水平",
+    "aliases": [
+      "裂纹张开水平",
+      "Kop",
+      "K_op"
+    ],
+    "symbol": "K_op",
+    "short": "重新加载到裂纹按所选测量判据打开时的强度。",
+    "chapter": "chapters/07-growth.md#closure"
+  },
+  {
+    "term": "有效应力强度因子范围",
+    "aliases": [
+      "有效 ΔK",
+      "有效ΔK",
+      "ΔKeff"
+    ],
+    "symbol": "ΔK_eff",
+    "short": "扣除裂面尚未打开的部分后，估计能用于张开扩展的那段范围。",
+    "chapter": "chapters/07-growth.md#closure"
+  },
+  {
+    "term": "裂纹扩展速率",
+    "aliases": [
+      "扩展速率",
+      "FCGR",
+      "da/dN"
+    ],
+    "symbol": "da/dN",
+    "short": "每轮加载裂纹平均前进多远，要说清量的是哪个方向。",
+    "chapter": "chapters/07-growth.md#rate"
+  },
+  {
+    "term": "门槛值",
+    "aliases": [
+      "疲劳裂纹扩展门槛值",
+      "ΔKth"
+    ],
+    "symbol": "ΔK_th",
+    "short": "规定条件下裂纹增长极慢时对应的载荷强度范围，不能保证小裂纹绝不增长。",
+    "chapter": "chapters/07-growth.md#paris"
+  },
+  {
+    "term": "断裂韧度",
+    "aliases": [
+      "fracture toughness"
+    ],
+    "symbol": "",
+    "short": "在指定条件下，材料抵抗裂纹快速失稳的能力。",
+    "chapter": "chapters/07-growth.md#paris"
+  },
+  {
+    "term": "Paris 公式",
+    "aliases": [
+      "Paris 定律",
+      "帕里斯公式",
+      "Paris law"
+    ],
+    "symbol": "",
+    "short": "把一轮中裂尖受力的变化范围换算成中间稳定段扩展速度的经验公式。",
+    "chapter": "chapters/07-growth.md#paris"
+  },
+  {
+    "term": "Paris 系数",
+    "aliases": [
+      "Paris 常数"
+    ],
+    "symbol": "C",
+    "short": "决定稳定段扩展速度量级的拟合参数，所用单位改变时数值也会变。",
+    "chapter": "chapters/07-growth.md#paris"
+  },
+  {
+    "term": "Paris 指数",
+    "aliases": [
+      "Paris 斜率"
+    ],
+    "symbol": "m",
+    "short": "描述稳定段扩展速度随裂尖受力范围增大而增加得多快。",
+    "chapter": "chapters/07-growth.md#paris"
+  },
+  {
+    "term": "紧凑拉伸试样",
+    "aliases": [
+      "C(T) 试样",
+      "紧凑拉伸",
+      "compact tension"
+    ],
+    "symbol": "C(T)",
+    "short": "有两个销孔和侧槽的试件，拉开两孔让裂缝从槽端往前走。",
+    "chapter": "chapters/08-methods.md#compact"
+  },
+  {
+    "term": "疲劳预裂纹",
+    "aliases": [
+      "预裂纹"
+    ],
+    "symbol": "",
+    "short": "正式测量前，先反复加载从缺口长出的一小段尖裂纹。",
+    "chapter": "chapters/08-methods.md#compact"
+  },
+  {
+    "term": "光学显微镜",
+    "aliases": [
+      "optical microscopy"
+    ],
+    "symbol": "OM",
+    "short": "用光和镜头把小东西放大，适合看整体轮廓和定位。",
+    "chapter": "chapters/08-methods.md#scopes"
+  },
+  {
+    "term": "扫描电镜",
+    "aliases": [
+      "扫描电子显微镜",
+      "SEM",
+      "scanning electron microscopy"
+    ],
+    "symbol": "",
+    "short": "用一束电子逐点扫描，收集回应来显示微小表面细节。",
+    "chapter": "chapters/08-methods.md#scopes"
+  },
+  {
+    "term": "电子背散射衍射",
+    "aliases": [
+      "EBSD",
+      "electron backscatter diffraction"
+    ],
+    "symbol": "",
+    "short": "根据材料里电子散射产生的花样，测量晶格朝向的方法。",
+    "chapter": "chapters/08-methods.md#scopes"
+  },
+  {
+    "term": "能量色散 X 射线光谱分析",
+    "aliases": [
+      "EDS",
+      "能谱分析"
+    ],
+    "symbol": "",
+    "short": "把电子束照射后发出的特征射线按能量分开，辨认有哪些元素、哪里含量较高。",
+    "chapter": "chapters/08-methods.md#scopes"
+  },
+  {
+    "term": "激光共聚焦",
+    "aliases": [
+      "激光共聚焦显微镜",
+      "CLSM"
+    ],
+    "symbol": "",
+    "short": "把不同高度的清晰信息组合起来，估计表面哪里高、哪里低。",
+    "chapter": "chapters/08-methods.md#scopes"
+  },
+  {
+    "term": "显微硬度",
+    "aliases": [
+      "显微硬度试验",
+      "microhardness"
+    ],
+    "symbol": "",
+    "short": "用很小的压痕判断材料局部有多难压进去。",
+    "chapter": "chapters/08-methods.md#scopes"
+  },
+  {
+    "term": "计算机断层成像",
+    "aliases": [
+      "断层成像",
+      "computed tomography"
+    ],
+    "symbol": "CT",
+    "short": "从各个方向照射和计算，重建内部一层层切面。",
+    "chapter": "chapters/08-methods.md#tomography"
+  },
+  {
+    "term": "同步辐射 CT",
+    "aliases": [
+      "同步辐射CT",
+      "SR-CT"
+    ],
+    "symbol": "",
+    "short": "用强而明亮的特殊射线源，从多方向观察并还原试样内部。",
+    "chapter": "chapters/08-methods.md#tomography"
+  },
+  {
+    "term": "体素",
+    "aliases": [
+      "voxel"
+    ],
+    "symbol": "",
+    "short": "三维图像里的一小格，相当于有体积的像素。",
+    "chapter": "chapters/08-methods.md#tomography"
+  },
+  {
+    "term": "原位观察",
+    "aliases": [
+      "原位成像",
+      "in situ"
+    ],
+    "symbol": "",
+    "short": "试样仍在试验装置中时，在不同阶段观察它怎样变化。",
+    "chapter": "chapters/08-methods.md#tomography"
+  },
+  {
+    "term": "连续切片",
+    "aliases": [
+      "serial sectioning"
+    ],
+    "symbol": "",
+    "short": "逐层去除材料并记录每层的样子，借此重建内部。",
+    "chapter": "chapters/08-methods.md#tomography"
+  },
+  {
+    "term": "配准",
+    "aliases": [
+      "空间配准",
+      "registration"
+    ],
+    "symbol": "",
+    "short": "找到不同图上的共同位置，让它们在同一套坐标中对齐。",
+    "chapter": "chapters/08-methods.md#tomography"
+  },
+  {
+    "term": "有限元",
+    "aliases": [
+      "有限元法",
+      "FEM",
+      "finite element method"
+    ],
+    "symbol": "",
+    "short": "把复杂物体分成小块，要求相邻块变形和受力相互协调，再合起来计算。",
+    "chapter": "chapters/08-methods.md#model"
+  },
+  {
+    "term": "晶体塑性",
+    "aliases": [
+      "晶体塑性有限元",
+      "CPFEM",
+      "crystal plasticity"
+    ],
+    "symbol": "",
+    "short": "让各处晶体按自己的方向和滑动阻力来变形的模型。",
+    "chapter": "chapters/08-methods.md#model"
+  },
+  {
+    "term": "相场",
+    "aliases": [
+      "相场法",
+      "phase field"
+    ],
+    "symbol": "",
+    "short": "用一张随位置变化的数值图描述完好到开裂的过渡，并计算它怎样发展。",
+    "chapter": "chapters/08-methods.md#model"
+  },
+  {
+    "term": "取样方向",
+    "aliases": [
+      "取样取向",
+      "sampling orientation"
+    ],
+    "symbol": "",
+    "short": "在原来那块金属里，怎样摆放和切出试片。要记住裂纹面的朝向和前进方向。",
+    "chapter": "chapters/09-wang.md#cuts"
+  },
+  {
+    "term": "T–S",
+    "aliases": [
+      "T-S"
+    ],
+    "symbol": "",
+    "short": "王晓波试片中，裂纹面垂直于横轴 T，裂纹沿堆高轴 S 前进，大致顺着柱子走。",
+    "chapter": "chapters/09-wang.md#cuts"
+  },
+  {
+    "term": "S–T",
+    "aliases": [
+      "S-T"
+    ],
+    "symbol": "",
+    "short": "裂纹面垂直于堆高轴 S，裂纹沿横轴 T 前进，像在吸管端面上划一道线。",
+    "chapter": "chapters/09-wang.md#cuts"
+  },
+  {
+    "term": "T–L",
+    "aliases": [
+      "T-L"
+    ],
+    "symbol": "",
+    "short": "裂纹面垂直于横轴 T，裂纹沿另一横轴 L 前进。前缘大致顺着柱子，推进方向横过柱子。",
+    "chapter": "chapters/09-wang.md#cuts"
+  },
+  {
+    "term": "转折点",
+    "aliases": [
+      "拐点"
+    ],
+    "symbol": "",
+    "short": "这里指一条拟合曲线改变斜率的位置，与裂纹慢到几乎不长的门槛值不同。",
+    "chapter": "chapters/09-wang.md#finding"
+  },
+  {
+    "term": "柱状晶界",
+    "aliases": [
+      "柱界",
+      "柱状晶晶界"
+    ],
+    "symbol": "",
+    "short": "相邻两根大柱子之间的分界。孔壁旁小晶体的边界属于另一个尺度。",
+    "chapter": "chapters/09-wang.md#boundary"
+  },
+  {
+    "term": "平均粗糙度",
+    "aliases": [
+      "轮廓算术平均偏差"
+    ],
+    "symbol": "R_a",
+    "short": "沿一条测量线，表面轮廓偏离平均线的距离取平均。凸起和凹下都按正距离计。",
+    "chapter": "chapters/09-wang.md#roughness"
+  },
+  {
+    "term": "维氏硬度",
+    "aliases": [
+      "Vickers hardness"
+    ],
+    "symbol": "HV",
+    "short": "用金刚石小方锥压出痕迹。同样的试验力下，压痕越小，材料越硬。",
+    "chapter": "chapters/09-wang.md#hardness"
+  },
+  {
+    "term": "弹性模量",
+    "aliases": [
+      "杨氏模量"
+    ],
+    "symbol": "",
+    "short": "在这里指单轴拉伸时，材料在可恢复的直线段内有多难拉长。",
+    "chapter": "chapters/09-wang.md#hardness"
+  },
+  {
+    "term": "屈服强度",
+    "aliases": [
+      "yield strength"
+    ],
+    "symbol": "",
+    "short": "开始明显留下永久变形时对应的应力，要按规定的试验判据确定。",
+    "chapter": "chapters/09-wang.md#hardness"
+  },
+  {
+    "term": "极图",
+    "aliases": [
+      "PF",
+      "pole figure"
+    ],
+    "symbol": "",
+    "short": "把许多晶体里某一类晶面的垂直方向标在一张图上，看哪些方向特别集中。",
+    "chapter": "chapters/09-wang.md#ebsd"
+  },
+  {
+    "term": "反极图取向图",
+    "aliases": [
+      "IPF",
+      "IPF 图"
+    ],
+    "symbol": "",
+    "short": "固定试样的一根轴，按它在各个晶体内对应的方向给每处着色。先看选的轴和色标。",
+    "chapter": "chapters/09-wang.md#ebsd"
+  },
+  {
+    "term": "穿晶扩展",
+    "aliases": [
+      "穿晶",
+      "transgranular"
+    ],
+    "symbol": "",
+    "short": "裂纹穿过晶粒内部。",
+    "chapter": "chapters/10-grains.md#trans"
+  },
+  {
+    "term": "偏折",
+    "aliases": [
+      "裂纹偏折",
+      "tilt"
+    ],
+    "symbol": "",
+    "short": "裂纹面改变倾角，像折纸那样转向。",
+    "chapter": "chapters/10-grains.md#tilt"
+  },
+  {
+    "term": "扭转",
+    "aliases": [
+      "裂纹扭转",
+      "twist"
+    ],
+    "symbol": "",
+    "short": "相邻的裂纹面在空间中拧开，跨过交界时可能接不上。",
+    "chapter": "chapters/10-grains.md#tilt"
+  },
+  {
+    "term": "片层间脱黏",
+    "aliases": [
+      "层间脱黏",
+      "interlamellar decohesion"
+    ],
+    "symbol": "",
+    "short": "相邻的薄片沿交界处逐渐分离。",
+    "chapter": "chapters/10-grains.md#interface"
+  },
+  {
+    "term": "分叉",
+    "aliases": [
+      "裂纹分叉",
+      "branching"
+    ],
+    "symbol": "",
+    "short": "一条裂纹向前发展时分成几条支路。",
+    "chapter": "chapters/10-grains.md#interface"
+  },
+  {
+    "term": "二次裂纹",
+    "aliases": [
+      "secondary crack"
+    ],
+    "symbol": "",
+    "short": "主裂纹附近另外出现的小裂纹。",
+    "chapter": "chapters/10-grains.md#interface"
+  },
+  {
+    "term": "桥联",
+    "aliases": [
+      "裂纹桥联",
+      "bridging"
+    ],
+    "symbol": "",
+    "short": "已开裂区域之间仍有一段材料像小桥一样连接两侧并传力。",
+    "chapter": "chapters/10-grains.md#shield"
+  },
+  {
+    "term": "屏蔽",
+    "aliases": [
+      "裂尖屏蔽",
+      "shielding"
+    ],
+    "symbol": "",
+    "short": "某种局部作用使裂尖实际感到的开裂作用减弱。",
+    "chapter": "chapters/10-grains.md#shield"
+  },
+  {
+    "term": "热影响区",
+    "aliases": [
+      "HAZ"
+    ],
+    "symbol": "",
+    "short": "附近加热后内部组织发生变化的一带材料。",
+    "chapter": "chapters/11-evidence.md#recent"
+  },
+  {
+    "term": "长半轴",
+    "aliases": [
+      "椭圆长半轴"
+    ],
+    "symbol": "c",
+    "short": "椭圆中心到最远端的距离。",
+    "chapter": "chapters/12-ellipse.md#ideal"
+  },
+  {
+    "term": "短半轴",
+    "aliases": [
+      "椭圆短半轴"
+    ],
+    "symbol": "a",
+    "short": "椭圆中心到最近端的距离。",
+    "chapter": "chapters/12-ellipse.md#ideal"
+  },
+  {
+    "term": "局部法向",
+    "aliases": [
+      "法向推进方向"
+    ],
+    "symbol": "",
+    "short": "在当前裂纹面内，垂直前缘切线并朝尚未开裂一侧的方向。",
+    "chapter": "chapters/14-local.md#speed"
+  },
+  {
+    "term": "残差",
+    "aliases": [
+      "residual"
+    ],
+    "symbol": "",
+    "short": "实际测量和模型预测相减后留下的差。",
+    "chapter": "chapters/15-study.md#residual"
+  },
+  {
+    "term": "等效直径",
+    "aliases": [
+      "等效圆直径",
+      "equivalent diameter"
+    ],
+    "symbol": "",
+    "short": "把断面上的孔换成面积相等的圆，量这个圆的直径。",
+    "chapter": "chapters/17-reading-a.md#pore-distance"
+  },
+  {
+    "term": "孔心距",
+    "aliases": [
+      "孔心至外表面距离",
+      "孔深"
+    ],
+    "symbol": "",
+    "short": "在这组试验中，指断面上从孔中心到试棒外表面的最短距离。起点取孔中心。",
+    "chapter": "chapters/17-reading-a.md#pore-distance"
+  },
+  {
+    "term": "偏析",
+    "aliases": [
+      "元素偏析",
+      "segregation"
+    ],
+    "symbol": "",
+    "short": "某种元素在材料中分布不均，例如孔壁上铝的含量比周围金属高。",
+    "chapter": "chapters/17-reading-a.md#origin-mechanism"
+  },
+  {
+    "term": "微柱状晶",
+    "aliases": [
+      "微柱晶"
+    ],
+    "symbol": "",
+    "short": "2019 年论文里，大柱子里面取向较一致、外形更细长的区域，尺寸比大柱子小。",
+    "chapter": "chapters/17-reading-a.md#origin-mechanism"
+  },
+  {
+    "term": "不完整晶界",
+    "aliases": [
+      "孔边不完整晶界"
+    ],
+    "symbol": "",
+    "short": "这里指小晶体原有的边界被孔截断，在孔壁处中止。",
+    "chapter": "chapters/17-reading-a.md#origin-mechanism"
+  },
+  {
+    "term": "解理",
+    "aliases": [
+      "解理开裂",
+      "cleavage"
+    ],
+    "symbol": "",
+    "short": "晶体沿特定晶面劈开，可能在断口上留下一片较平的面。",
+    "chapter": "chapters/17-reading-a.md#origin-mechanism"
+  },
+  {
+    "term": "主平面",
+    "aliases": [
+      "突出主平面"
+    ],
+    "symbol": "",
+    "short": "这里指大孔边上特别醒目的一块平整断面。看不到它时，放大仍可能看到更小的平面。",
+    "chapter": "chapters/17-reading-a.md#pore-modes"
+  },
+  {
+    "term": "等效应力强度因子范围",
+    "aliases": [
+      "等效 ΔK",
+      "ΔKeq"
+    ],
+    "symbol": "ΔK_eq",
+    "short": "用孔的断面面积和一轮应力变化等估出一个数来比较不同孔，不能当成裂纹前缘每一点的值。",
+    "chapter": "chapters/17-reading-a.md#equiv"
+  }
+]

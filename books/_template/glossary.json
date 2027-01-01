@@ -1,0 +1,24 @@
+[
+  {
+    "term": "应力强度因子",
+    "aliases": [
+      "Stress Intensity Factor",
+      "SIF"
+    ],
+    "symbol": "K",
+    "short": "衡量裂纹尖端附近受力有多“凶”的一个数，越大裂纹越容易往前走。",
+    "chapter": "chapters/01-formats.md#what-is-k"
+  },
+  {
+    "term": "海滩纹",
+    "aliases": [
+      "beach marks"
+    ],
+    "short": "疲劳断口上一圈一圈的弧线，每一圈是裂纹在某个时刻停留过的位置。"
+  },
+  {
+    "term": "柱状晶",
+    "aliases": [],
+    "short": "长得像一根根柱子的晶粒，增材制造时顺着散热方向长出来。"
+  }
+]

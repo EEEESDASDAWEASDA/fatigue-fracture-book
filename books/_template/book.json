@@ -1,0 +1,25 @@
+{
+  "id": "_template",
+  "title": "写书模板",
+  "subtitle": "新书照着这个文件夹的样子写",
+  "authors": "示例",
+  "updated": "2027-01-01",
+  "description": "这是一本只有两章的示例书，把阅读器支持的写法都用了一遍：公式、图、表格、四种提示框、术语解释、交互页面、章节之间的链接。要加新书时，复制这个文件夹改名即可。",
+  "parts": [
+    {
+      "title": "第一部分 示例",
+      "chapters": [
+        {
+          "file": "chapters/01-formats.md",
+          "title": "第 1 章 各种写法",
+          "summary": "公式、图、表格、提示框都长什么样"
+        },
+        {
+          "file": "chapters/02-links.md",
+          "title": "第 2 章 链接和引用",
+          "summary": "怎么链接到别的章节和参考文献"
+        }
+      ]
+    }
+  ]
+}

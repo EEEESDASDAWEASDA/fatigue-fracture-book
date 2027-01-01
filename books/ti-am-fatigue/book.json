@@ -1,0 +1,165 @@
+{
+  "id": "ti-am-fatigue",
+  "title": "读懂钛合金疲劳断口",
+  "subtitle": "从一粒晶体到一圈海滩纹",
+  "authors": "Codex 编写",
+  "updated": "2027-01-01",
+  "description": "写给拿到增材制造钛合金断口的初学者。从金属里的晶粒出发，用照片判读、数字算例和交互图，理解裂纹怎样绕开障碍、为什么会趋圆，以及一圈上各处为什么有快慢。",
+  "parts": [
+    {
+      "title": "前言",
+      "chapters": [
+        {
+          "file": "chapters/00-start.md",
+          "title": "第 0 章 把断口当成一张有时间的地图",
+          "summary": "从一张照片提出三个可以检验的问题。"
+        }
+      ]
+    },
+    {
+      "title": "第一部分　看懂材料、载荷和测量",
+      "chapters": [
+        {
+          "file": "chapters/01-metal.md",
+          "title": "第 1 章 金属里面的方向",
+          "summary": "从铺砖和码橘子理解晶粒、晶界、相与取向。"
+        },
+        {
+          "file": "chapters/02-printing.md",
+          "title": "第 2 章 一根钛合金棒怎样长出来",
+          "summary": "读懂材料牌号、成形路线、柱状晶、片层和缺陷。"
+        },
+        {
+          "file": "chapters/03-slip.md",
+          "title": "第 3 章 同样的拉力，为什么有些地方先滑动",
+          "summary": "从应力应变出发，亲手算一次晶体内的剪应力。"
+        },
+        {
+          "file": "chapters/04-cycles.md",
+          "title": "第 4 章 反复拉，怎样算一次",
+          "summary": "读载荷记录，分清幅值、范围、应力比和标记块。"
+        },
+        {
+          "file": "chapters/05-surface.md",
+          "title": "第 5 章 在断口上找到时间和方向",
+          "summary": "区分裂纹源、前缘、海滩纹、条带和鱼眼区。"
+        },
+        {
+          "file": "chapters/06-intensity.md",
+          "title": "第 6 章 裂尖附近的力有多集中",
+          "summary": "从二维裂尖走向三维前缘，读懂 K 和三种开裂方式。"
+        },
+        {
+          "file": "chapters/07-growth.md",
+          "title": "第 7 章 从一次循环到一段增长",
+          "summary": "逐步计算 ΔK、闭合和 Paris 区的平均速率。"
+        },
+        {
+          "file": "chapters/08-methods.md",
+          "title": "第 8 章 实验和计算各能告诉你什么",
+          "summary": "认识试样、显微镜、三维成像和数值模拟。"
+        }
+      ]
+    },
+    {
+      "title": "第二部分　从晶体取向到三维裂纹",
+      "chapters": [
+        {
+          "file": "chapters/09-wang.md",
+          "title": "第 9 章 王晓波怎样追踪一整条裂纹",
+          "summary": "读懂三种取样、标记线和方向差异，区分总体实测速率与局部推断。"
+        },
+        {
+          "file": "chapters/10-grains.md",
+          "title": "第 10 章 裂纹进入下一个晶粒",
+          "summary": "看滑移、界面、偏折、扭转与闭合如何改变局部扩展。"
+        },
+        {
+          "file": "chapters/11-evidence.md",
+          "title": "第 11 章 从单个片层集束到三维试样",
+          "summary": "比较 2024 至 2026 年的关键实验证据与模型进展。"
+        },
+        {
+          "file": "chapters/12-ellipse.md",
+          "title": "第 12 章 一条扁裂纹怎样变圆",
+          "summary": "用椭圆解和交互实验解释几何反馈及其边界。"
+        },
+        {
+          "file": "chapters/13-marks.md",
+          "title": "第 13 章 看得见的一圈是怎样留下的",
+          "summary": "对照实测环纹、计算轮廓和鱼眼边界。"
+        },
+        {
+          "file": "chapters/14-local.md",
+          "title": "第 14 章 同一圈上的点，谁走得更快",
+          "summary": "拆开局部 K、有效驱动力和材料阻力。"
+        }
+      ]
+    },
+    {
+      "title": "第三部分　回到你的试样",
+      "chapters": [
+        {
+          "file": "chapters/15-study.md",
+          "title": "第 15 章 把自己的断口变成一次研究",
+          "summary": "建立局部速率、三维计算和组织配准的检验流程。"
+        },
+        {
+          "file": "chapters/16-questions.md",
+          "title": "第 16 章 读完先回答这四个问题",
+          "summary": "用一张记录表判断现有试样支持什么结论。"
+        }
+      ]
+    },
+    {
+      "title": "第四部分　文献导读",
+      "chapters": [
+        {
+          "file": "chapters/17-reading-a.md",
+          "title": "第 17 章 文献导读一 · 从气孔到晶粒取向",
+          "summary": "01 至 08，从王晓波两篇全文读到孔边萌生、局部取向与扩展机制。"
+        },
+        {
+          "file": "chapters/18-reading-b.md",
+          "title": "第 18 章 文献导读二 · 看见前缘和测量快慢",
+          "summary": "09 至 16，对照局部观测、真实环纹与模拟。"
+        },
+        {
+          "file": "chapters/19-reading-c.md",
+          "title": "第 19 章 文献导读三 · 模型、理论和测量边界",
+          "summary": "17 至 26，从三维成像和模拟读到经典解和试验方法。"
+        },
+        {
+          "file": "chapters/20-learning.md",
+          "title": "第 20 章 文献导读四 · 打牢基础的补充读物",
+          "summary": "27 至 45，教材、实验方法与两篇补充论文。"
+        }
+      ]
+    },
+    {
+      "title": "附录　查词、查式与查证",
+      "chapters": [
+        {
+          "file": "chapters/88-glossary.md",
+          "title": "第 21 章 术语表",
+          "summary": "按学习顺序查找名字、同义词和解释。"
+        },
+        {
+          "file": "chapters/89-symbols.md",
+          "title": "第 22 章 符号表",
+          "summary": "查看公式读法、单位和计算例子。"
+        },
+        {
+          "file": "chapters/91-references.md",
+          "title": "第 23 章 参考文献",
+          "summary": "按编号返回题录、公开链接和中文导读。"
+        },
+        {
+          "file": "chapters/92-map.md",
+          "title": "第 24 章 原回复对照表",
+          "summary": "逐节、逐图追查原对话的内容和核读修正。"
+        }
+      ]
+    }
+  ]
+}

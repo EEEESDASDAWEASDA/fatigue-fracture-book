@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沿着裂纹前缘走一圈</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:20px;max-width:910px;font:15px/1.6 var(--font-sans,system-ui),"PingFang SC",sans-serif;background:var(--background,#fff);color:var(--foreground,#172333);--line:var(--border,#dbe0e6);--quiet:var(--muted-foreground,#53657a);--one:var(--chart-1,#087e82);--two:var(--chart-2,#c45a22);--three:var(--chart-3,#514fc5)}
+h1{font-size:21px;line-height:1.35;margin:0 0 6px}p{margin:5px 0 10px}.note,small{font-size:13px;color:var(--quiet)}nav{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}button{font:inherit;font-weight:550;cursor:pointer;border:1px solid var(--line);border-radius:var(--radius,9px);padding:7px 12px;color:inherit;background:transparent}button:hover{background:var(--accent,#eef4f9);color:var(--accent-foreground,#142334)}button[aria-pressed=true]{background:var(--primary,#173b57);color:var(--primary-foreground,#fff);border-color:transparent}button:focus-visible,input:focus-visible{outline:2px solid var(--ring,#22799e);outline-offset:3px}
+.chart{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(222px,1fr);align-items:center;gap:16px}svg{width:100%;height:auto;display:block;max-height:322px}svg text{fill:currentColor;font-size:15px}svg text.key{font-weight:700;font-size:16px}label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:6px;font-size:14px}output{font-variant-numeric:tabular-nums;font-weight:650}input{width:100%;margin:10px 0 14px;accent-color:var(--one)}.read{border-left:3px solid var(--one);padding-left:12px;margin-top:8px;font-size:14px}.read strong{display:block;font-size:21px;font-weight:650;line-height:1.25;margin-bottom:6px;font-variant-numeric:tabular-nums}footer{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}summary{cursor:pointer;color:var(--quiet);font-size:13px}details p{font-size:13px;overflow-wrap:anywhere}sub,sup{line-height:0}.scale{font-variant-numeric:tabular-nums} [hidden]{display:none!important}@media(max-width:570px){body{padding:15px}.chart{grid-template-columns:1fr;gap:2px}svg{max-height:262px}button{font-size:13px;padding:6px 9px}nav{margin:12px 0 5px}h1{font-size:19px}}
+</style>
+</head>
+<body>
+<h1>沿着裂纹前缘走一圈</h1>
+<p class="note" id="intro">正对着裂纹面看，拉力垂直屏幕。轮廓是这一刻仍在扩展的边缘。</p>
+<nav aria-label="选择示例"><button data-mode="0" aria-pressed="true">① 同一圈的 K</button><button data-mode="1" aria-pressed="false">② 椭圆如何趋圆</button><button data-mode="2" aria-pressed="false">③ 从纹距算速度</button></nav>
+<div class="chart">
+<svg id="plot" role="img" aria-label="可调的内部椭圆裂纹示意" viewBox="0 0 400 322" xmlns="http://www.w3.org/2000/svg"></svg>
+<div>
+<div id="rbox"><label for="ratio"><span id="rc">长短轴比 c/a</span><output id="rv"></output></label><input type="range" id="ratio" min="1" max="4" value="2" step=".05"></div>
+<div id="pbox"><label for="p"><span>沿前缘移动 P 点</span><output id="pv"></output></label><input type="range" min="0" max="360" step="1" value="55" id="p"></div>
+<div id="gbox" hidden><label for="g">长半轴增至初值的<output id="gv"></output></label><input type="range" min="1" max="3" value="2.5" step=".05" id="g"></div>
+<div id="nbox" hidden><label for="n">两次标记相隔的循环数<output id="nv"></output></label><input type="range" min="1000" max="20000" value="10000" step="1000" id="n"></div>
+<div id="read" class="read" aria-live="polite"></div>
+</div></div>
+<footer><p id="desc" class="note"></p>
+<details><summary>查看公式与适用范围</summary>
+<p>前两页用无限、均匀、各向同性、线弹性体中垂直受拉的内部平面椭圆裂纹。取右端 A、上端 B，长半轴 c，短半轴 a。P 点坐标为 (c cos φ, a sin φ)，φ 是椭圆参数角。按 Irwin 解，K<sub>I</sub>(P) / K<sub>I</sub>(A) = [cos²φ + (c/a)² sin²φ]<sup>1/4</sup>。第一图每次都以当前椭圆的 A 点归一化。</p>
+<p>第二图假设始终为椭圆，两轴端均遵循同一 Paris 关系，取示例指数 m = 3。由 da/dc = (c/a)<sup>m/2</sup> 得 a<sup>2.5</sup> − a₀<sup>2.5</sup> = c<sup>2.5</sup> − c₀<sup>2.5</sup>。等长半轴增量取样。忽略门槛、闭合及晶体各向异性，不能用于预测实际短裂纹寿命。参见 NASA 报告 19790007156 式 (1) 和 Alegre 等 2022 年的轴端推进方法。</p>
+<p>第三图用虚构的平面标记线展示距离及平均速率。两处均沿旧前缘的局部法线测量。真实断口要确认条带与载荷块一一对应，并评估起伏与投影误差。</p></details></footer>
+<script>
+const $=id=>document.getElementById(id),TAU=Math.PI*2;
+const line=(x,y,X,Y,c="currentColor",w=1.4,d="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>';
+const txt=(x,y,v,anchor="middle",b=false)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" class="'+(b?'key':'')+'">'+v+'</text>';
+const dot=(x,y,c,r=5)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="var(--background,#fff)" stroke-width="1.8"/>';
+const ellipse=(a,b,c,w=2,d="",o=1)=>'<ellipse cx="200" cy="161" rx="'+a+'" ry="'+b+'" stroke="'+c+'" stroke-opacity="'+o+'" stroke-dasharray="'+d+'" fill="none" stroke-width="'+w+'"/>';
+const C1='var(--one)',C2='var(--two)',C3='var(--three)',Q='var(--quiet)';
+let mode=0;
+function draw(){
+const r=+$("ratio").value,phi=+$("p").value,g=+$("g").value,n=+$("n").value;
+$("rbox").hidden=mode===2;$("pbox").hidden=mode!==0;$("gbox").hidden=mode!==1;$("nbox").hidden=mode!==2;
+$("rc").textContent=mode?'初始长短轴比 c₀/a₀':'长短轴比 c/a';
+$("rv").textContent=r.toFixed(2)+' ∶ 1';$("pv").textContent=phi+'°';$("gv").textContent=g.toFixed(2)+' 倍';$("nv").textContent=n.toLocaleString("zh-CN");
+let svg='',read='',desc='',intro='';
+if(mode===0){
+const c=121,a=c/r,t=phi*TAU/360,X=200+c*Math.cos(t),Y=161-a*Math.sin(t),k=Math.pow(Math.cos(t)**2+r*r*Math.sin(t)**2,.25),kb=Math.sqrt(r);
+intro='正对着裂纹面看，拉力垂直屏幕。椭圆轮廓是当前前缘，移动 P 点可比较各处的张开型 K。';
+svg=ellipse(c,a,C1,3)+line(200-c,161,200+c,161,Q,1,'4 4')+line(200,161-a,200,161+a,Q,1,'4 4')+txt(260,181,'c')+txt(188,166-a/2,'a','end')+line(200,161,X,Y,C3,1.8)+dot(200,161,Q,3)+dot(200+c,161,C1)+dot(200,161-a,C2)+txt(335,167,'A  1.00','start',true)+txt(200,145-a,'B  '+kb.toFixed(2),'middle',true)+dot(X,Y,C3,7);
+if(Math.hypot(X-321,Y-161)>34&&Math.hypot(X-200,Y-161+a)>28)svg+=txt(X+(X>=200?14:-14),Y+(Y>=161?15:-7),'P','middle',true);
+read='<strong>K(P) / K(A) = '+k.toFixed(2)+'</strong>'+(r===1?'现在是圆。任意移动 P 点，整圈 K 相同。':'上、下两端的 K 比左、右两端高约 '+((kb-1)*100).toFixed(1)+'%。把长短轴比调到 1，再绕一圈看看。');
+desc='A 在长轴端，B 在短轴端。每次都把 A 的 K 记作 1。这里比较同一条前缘上的相对大小，数值没有单位。';
+}else if(mode===1){
+const af=x=>Math.pow(x**2.5-1+r**(-2.5),.4),a=af(g),z=43;
+intro='初始裂纹用虚线表示，实线表示它长大后的轮廓。拖动第二个滑块，看短轴如何追上长轴。';
+for(let i=1;i<9;i++){const x=1+i*.22;if(x<g-.04)svg+=ellipse(x*z,af(x)*z,C1,1.3,'',.4)}
+svg+=ellipse(g*z,a*z,C1,3)+ellipse(z,z/r,C2,2,'4 3')+line(200,161,200+z*g,161,Q,1,'3 3')+line(200,161,200,161-z*a,Q,1,'3 3')+dot(200+z*g,161,C1)+dot(200,161-z*a,C1)+txt(200+z*g+14,166,'A')+txt(200,148-z*a,'B');
+read='<strong>当前长短轴比 '+(g/a).toFixed(3)+' ∶ 1</strong>最初 B、A 两点的 K 之比为 '+Math.sqrt(r).toFixed(3)+'，现在为 '+Math.sqrt(g/a).toFixed(3)+'。'+(r===1?'起始为圆，扩展后仍为圆。':'随着椭圆变圆，两端的差距也会减小。');
+desc='简化计算只跟踪两个轴端。浅色轮廓按长半轴的等增量绘制，间隔的循环数可以不同。它们是计算结果，不代表断口上必然出现可见的纹路。';
+}else{
+intro='假设两次标记之间，上方沿法线推进了 30 μm，右方推进了 10 μm。调整循环数，看看两边的平均速度。';
+svg=ellipse(76,76,Q,2,'5 4')+ellipse(96,136,C1,3)+line(200,85,200,25,C2,3)+line(276,161,296,161,C2,3)+dot(200,25,C2)+dot(200,85,C2)+dot(276,161,C2)+dot(296,161,C2)+txt(212,60,'30 μm','start',true)+line(286,157,309,134,Q,1.2)+txt(312,132,'10 μm','start',true)+txt(200,156,'前一次标记')+txt(200,178,'（虚线）')+txt(200,318,'后一次标记（实线）');
+read='<strong>上方 '+(30000/n).toFixed(2)+' nm/循环</strong><strong>右方 '+(10000/n).toFixed(2)+' nm/循环</strong>相同循环数内，上方平均推进速度是右方的 3 倍。';
+desc='教学假设数据，独立于前两个示例。纹距能帮助测量区间平均速度。要判断速度差来自 K、晶粒取向还是闭合，还需要其他证据。';
+}
+$("plot").innerHTML=svg;$("plot").setAttribute('aria-label',intro);$("intro").textContent=intro;$("read").innerHTML=read;$("desc").textContent=desc;
+}
+document.querySelectorAll("button").forEach(b=>b.onclick=()=>{mode=+b.dataset.mode;document.querySelectorAll("button").forEach(t=>t.setAttribute("aria-pressed",t===b));draw()});
+document.querySelectorAll("input").forEach(el=>el.oninput=draw);draw();
+</script>
+</body></html>

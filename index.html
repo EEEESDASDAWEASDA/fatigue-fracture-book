@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>断口研究读本</title>
+<meta name="description" content="面向零基础读者的疲劳断口与裂纹扩展读本。">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  // 先套用上次选的主题，避免打开时闪一下
+  (function () {
+    try {
+      var s = JSON.parse(localStorage.getItem("ebook.settings") || "{}");
+      var t = s.theme || "auto";
+      if (t === "auto") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+      if (s.font) document.documentElement.dataset.font = s.font;
+      if (s.size) document.documentElement.style.setProperty("--reader-size", s.size + "px");
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header id="topbar">
+  <button id="btn-menu" class="icon-btn" aria-label="打开目录" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <a id="brand" href="#/">断口研究读本</a>
+  <span id="crumb"></span>
+  <span class="spacer"></span>
+  <button id="btn-search" class="icon-btn" aria-label="搜索本书" hidden>
+    <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <button id="btn-settings" class="icon-btn" aria-label="阅读设置" aria-haspopup="true">
+    <span aria-hidden="true" class="aa">Aa</span>
+  </button>
+</header>
+
+<div id="settings" class="panel" hidden>
+  <div class="row">
+    <span class="label">字号</span>
+    <button data-size="-1" aria-label="减小字号">A−</button>
+    <span id="size-now"></span>
+    <button data-size="1" aria-label="增大字号">A+</button>
+  </div>
+  <div class="row">
+    <span class="label">字体</span>
+    <button data-font="sans">黑体</button>
+    <button data-font="serif">宋体</button>
+  </div>
+  <div class="row">
+    <span class="label">背景</span>
+    <button data-theme="auto">跟随系统</button>
+    <button data-theme="light">白</button>
+    <button data-theme="sepia">米黄</button>
+    <button data-theme="dark">深色</button>
+  </div>
+</div>
+
+<div id="layout">
+  <nav id="sidebar" aria-label="目录" hidden></nav>
+  <div id="scrim" hidden></div>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<div id="search" class="overlay" hidden>
+  <div class="sheet" role="dialog" aria-label="搜索本书">
+    <div class="search-head">
+      <input id="search-input" type="search" placeholder="在本书里搜索，例如：海滩纹、ΔK" autocomplete="off">
+      <button id="search-close" class="icon-btn" aria-label="关闭搜索">✕</button>
+    </div>
+    <div id="search-results"></div>
+  </div>
+</div>
+
+<div id="termpop" role="tooltip" hidden></div>
+
+<noscript><p style="padding:2rem">这个读本需要浏览器开启 JavaScript 才能显示。</p></noscript>
+<script src="assets/vendor/marked.min.js"></script>
+<script src="assets/vendor/katex/katex.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

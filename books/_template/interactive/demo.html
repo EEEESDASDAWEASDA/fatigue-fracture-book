@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<body style="font-family:sans-serif;margin:18px">
+<label>裂纹半长 a = <b id="a">1.0</b> mm <input id="s" type="range" min="0.2" max="5" step="0.1" value="1" style="width:60%"></label>
+<p style="font-size:20px">K = <b id="k"></b> MPa·√m（应力 100 MPa，Y = 1）</p>
+<script>const s=document.getElementById("s");function u(){const a=+s.value;document.getElementById("a").textContent=a.toFixed(1);document.getElementById("k").textContent=(100*Math.sqrt(Math.PI*a/1000)).toFixed(2)}s.oninput=u;u()</script>
+</body></html>
