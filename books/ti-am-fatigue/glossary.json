@@ -27,6 +27,15 @@
     "chapter": "chapters/01-metal.md#grain"
   },
   {
+    "term": "晶格轴",
+    "aliases": [
+      "crystallographic axis"
+    ],
+    "symbol": "",
+    "short": "固定在原子格架上的参考方向，格架一转，这些方向也跟着转。",
+    "chapter": "chapters/01-metal.md#grain"
+  },
+  {
     "term": "晶粒",
     "aliases": [
       "grain"
@@ -210,6 +219,16 @@
     "chapter": "chapters/02-printing.md#grades"
   },
   {
+    "term": "微观组织",
+    "aliases": [
+      "显微组织",
+      "microstructure"
+    ],
+    "symbol": "",
+    "short": "把材料内部各部分放大，能看到它们各有多大、什么形状、怎样排在一起。",
+    "chapter": "chapters/02-printing.md#grades"
+  },
+  {
     "term": "TA15",
     "aliases": [
       "Ti-6.5Al-2Zr-1Mo-1V",
@@ -255,6 +274,15 @@
     ],
     "symbol": "",
     "short": "热源附近暂时熔成液体的那一小汪材料。",
+    "chapter": "chapters/02-printing.md#process"
+  },
+  {
+    "term": "熔道",
+    "aliases": [
+      "melt track"
+    ],
+    "symbol": "",
+    "short": "热源向前移，熔化的金属在后面凝固成的一道印迹。",
     "chapter": "chapters/02-printing.md#process"
   },
   {
@@ -313,7 +341,6 @@
   {
     "term": "成形方向",
     "aliases": [
-      "沉积方向",
       "堆高方向",
       "build direction"
     ],
@@ -331,11 +358,20 @@
     "chapter": "chapters/02-printing.md#columns"
   },
   {
+    "term": "原始 β 晶粒",
+    "aliases": [
+      "原始β晶粒",
+      "prior beta grain"
+    ],
+    "symbol": "",
+    "short": "把今天的组织往回追，找出高温时一颗 β 晶体占过的范围。它可能长得像柱子，也可能不长。",
+    "chapter": "chapters/02-printing.md#columns"
+  },
+  {
     "term": "原始 β 柱状晶",
     "aliases": [
       "原始β柱状晶",
-      "原始 β 晶粒",
-      "prior beta grain"
+      "prior columnar beta grain"
     ],
     "symbol": "",
     "short": "高温时形成的长柱形晶粒，冷下来后内部还会分成许多片层。",
@@ -348,6 +384,15 @@
     ],
     "symbol": "",
     "short": "新凝固的晶体顺着底下已有的原子格架继续生长。",
+    "chapter": "chapters/02-printing.md#columns"
+  },
+  {
+    "term": "温度梯度",
+    "aliases": [
+      "temperature gradient"
+    ],
+    "symbol": "",
+    "short": "在一个位置，往哪个方向温度升得最快，沿那个方向每单位距离会升高多少。",
     "chapter": "chapters/02-printing.md#columns"
   },
   {
@@ -844,11 +889,19 @@
   {
     "term": "标记带",
     "aliases": [
-      "标记线",
       "marker band"
     ],
     "symbol": "",
     "short": "特定加载过程可能留下的带状痕迹。量距离时先选同一侧的边。",
+    "chapter": "chapters/05-surface.md#marks"
+  },
+  {
+    "term": "标记线",
+    "aliases": [
+      "marker line"
+    ],
+    "symbol": "",
+    "short": "一组载荷留下的可辨细线，或从带状痕迹选出的一条边。相邻两带要选对应的边。",
     "chapter": "chapters/05-surface.md#marks"
   },
   {
@@ -1307,12 +1360,20 @@
   {
     "term": "晶体塑性",
     "aliases": [
-      "晶体塑性有限元",
-      "CPFEM",
       "crystal plasticity"
     ],
     "symbol": "",
     "short": "让各处晶体按自己的方向和滑动阻力来变形的模型。",
+    "chapter": "chapters/08-methods.md#model"
+  },
+  {
+    "term": "晶体塑性有限元",
+    "aliases": [
+      "CPFEM",
+      "crystal plasticity finite element method"
+    ],
+    "symbol": "",
+    "short": "把工件分成许多小块，由各块的晶格方向和滑动难易计算整体与局部变形的一种方法。",
     "chapter": "chapters/08-methods.md#model"
   },
   {
@@ -1388,6 +1449,15 @@
     ],
     "symbol": "R_a",
     "short": "沿一条测量线，表面轮廓偏离平均线的距离取平均。凸起和凹下都按正距离计。",
+    "chapter": "chapters/09-wang.md#roughness"
+  },
+  {
+    "term": "截止波长",
+    "aliases": [
+      "cutoff wavelength"
+    ],
+    "symbol": "",
+    "short": "测表面起伏时，用来区分较细的纹路和较长波浪的一把长度尺。",
     "chapter": "chapters/09-wang.md#roughness"
   },
   {
@@ -1504,6 +1574,16 @@
     ],
     "symbol": "",
     "short": "已开裂区域之间仍有一段材料像小桥一样连接两侧并传力。",
+    "chapter": "chapters/10-grains.md#shield"
+  },
+  {
+    "term": "裂纹连通",
+    "aliases": [
+      "裂纹并合",
+      "crack coalescence"
+    ],
+    "symbol": "",
+    "short": "原来分开的裂缝长到一起，形成连通的裂开区域。",
     "chapter": "chapters/10-grains.md#shield"
   },
   {

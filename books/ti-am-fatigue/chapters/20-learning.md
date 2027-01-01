@@ -24,13 +24,13 @@
 
 **题录** TWI. [Wire Arc Additive Manufacturing (WAAM)](https://www.twi-global.com/technical-knowledge/job-knowledge/arc-based-additive-manufacturing-137)
 
-英国焊接研究机构 TWI 介绍以电弧为热源、金属丝为原料的成形路线。用丝并不唯一限定热源，文献 07 的送丝组用的是电子束。查阅公开技术页的原理与材料段落，工艺原理无法证明某一条弧线的成因。[30](91-references.md#r30)
+英国焊接研究机构 TWI 介绍以电弧为热源、金属丝为原料的成形路线。用丝并不唯一限定热源，文献 07 的送丝组用的是电子束。[07，第 2.1 节](91-references.md#r07)查阅公开技术页的原理与材料段落，工艺原理无法证明某一条弧线的成因。[30](91-references.md#r30)
 
 ## 31 热等静压能改变什么 {#p31}
 
 **题录** Bodycote. [Hot Isostatic Pressing (HIP)](https://www.bodycote.com/what-we-do/hot-isostatic-pressing/isostatic-pressing-services/hot-isostatic-pressing-hip/)
 
-服务商把高温和各方向的气体压力结合来处理内部小孔。这个原理解释为什么要在台账中单列 HIP。这里只取公开页面对原理的说明，脚本访问落地页受限。不能据产品介绍断定一批试样所有缺陷都已闭合。[31](91-references.md#r31)
+服务商把高温和各方向的气体压力结合来处理内部小孔。这个原理解释为什么要在台账中单列 HIP。这里只取公开页面对原理的说明。不能据产品介绍断定一批试样所有缺陷都已闭合。[31](91-references.md#r31)
 
 ## 32 中文牌号和疲劳过程怎样联系 {#p32}
 
@@ -78,7 +78,7 @@
 
 **题录** Evident. [Confocal Laser Scanning Microscopes](https://evidentscientific.com/en/life-science-microscopes/confocal)
 
-厂商介绍共聚焦扫描和表面粗糙度等应用。同一块表面不同位置可在不同高度最清晰。测得的表面高度与金属内部还没露出的结构是不同数据。查阅公开产品技术说明，未采用产品宣传的性能值。[39](91-references.md#r39)
+厂商介绍共聚焦扫描和三维表面测量。针孔会挡掉不少离焦的光，使焦点所在的那一层更清楚。同一块表面不同位置可在不同高度最清晰。测得的表面高度与金属内部还没露出的结构是不同数据。查阅公开产品技术说明，未采用产品宣传的性能值。[39](91-references.md#r39)
 
 ## 40 压痕越小意味着什么 {#p40}
 
@@ -90,7 +90,7 @@
 
 **题录** Dassault Systèmes. [Abaqus Theory Guide, Stress intensity factor extraction](https://abaqus.uclouvain.be/English/SIMACAETHERefMap/simathe-c-stressintfact.htm)
 
-有限元软件理论手册介绍如何从裂尖附近算出的场提取三种模式的应力强度因子。相关方法用已知的辅助解帮助分离实际裂尖作用，能为每个前缘位置给值。它讲算法，不能替你补全看不见的裂面。查阅应力强度因子提取小节。[41](91-references.md#r41)
+有限元软件理论手册介绍如何从裂尖附近算出的场提取三种模式的应力强度因子。相关方法用已知的辅助解帮助分离实际裂尖作用，在线弹性条件下，能为沿前缘选定的一系列网格节点给出估计。节点之间若画成连续曲线，要分清原来的计算值和补画的插值。它讲算法，不能替你补全看不见的裂面。查阅应力强度因子提取小节。[41](91-references.md#r41)
 
 ## 42 一轮大载荷过后为什么会迟滞 {#p42}
 
@@ -114,4 +114,4 @@
 
 **题录** Jiří Kunz, Jan Siegl, Ivan Nedbal. [Quantitative Fractography – Well Spring of Intimate Knowledge in Fatigue Crack Growth History. Communications – Scientific Letters of the University of Žilina, 2006, 8(4), 10–14. DOI 10.26552/com.C.2006.4.10-14](https://doi.org/10.26552/com.C.2006.4.10-14)
 
-Kunz 等用飞机结构试验比较三种读法。其一，恒幅试验里把扫描电镜细条带间距和整体增长速度比较，图 2、3 显示直接等同在部分阶段误差很大，需事先标定。其二，机翼试验里一组 193 个不同循环包含可辨的重复阵风事件，图 4、5 用对应线距重建增长。其三，复杂飞行谱可以插入专门设计的标记。它回答了环纹如何计时，也解释了为什么失去对应关系后不能从一根线求速度。文中案例不直接验证增材钛合金取向，无法仅凭线距反演局部 K。已核读期刊全文第 10–14 页。[45](91-references.md#r45)
+Kunz 等用飞机结构试验比较三种读法。其一，恒幅试验里把扫描电镜细条带间距和整体增长速度比较，图 2、3 显示直接等同在部分阶段误差很大，需事先标定。其二，机翼试验里一组 193 个不同循环包含可辨的重复阵风事件，图 4、5 用对应线距重建增长。这一块模拟 16 次飞行，另加一次强阵风。对应的海滩纹要在显微镜下辨认。其三，复杂飞行谱可以插入专门设计的标记。图 6、7 把 100 次和 800 次恒幅循环分别当作电报码里的点和划，中间再用高幅循环隔开。它回答了环纹如何计时，也解释了为什么失去对应关系后不能从一根线求速度。文中案例不直接验证增材钛合金取向，无法仅凭线距反演局部 K。已核读期刊全文第 10–14 页。[45](91-references.md#r45)

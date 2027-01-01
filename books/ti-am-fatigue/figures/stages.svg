@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="348" viewBox="0 0 920 348" role="img" aria-labelledby="st sd" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="st">初始缺陷和扩展早、中、后期的一种可能路径</title>
+  <desc id="sd">四格比例相同。橙色不规则缺陷始终保持原样。裂纹在它周围向外长，绿色前缘从局部凹凸、整体较扁渐渐变得接近圆形。各格只画当时的一条前缘，未画任何实测标记。</desc>
+  <defs>
+    <path id="source" d="M-44 5L-39 -8L-19 -10L-12 -6L-4 -20L8 -22L14 -10L34 -7L43 3L35 15L21 17L12 9L0 13L-20 10L-30 17L-42 14Z" stroke="#9d411d" stroke-width="2.6" fill="#f6bd82"/>
+  </defs>
+  <rect width="920" height="348" rx="18" fill="#f8f8f4"/>
+  <g text-anchor="middle" font-size="23" font-weight="600" fill="#1e354b">
+    <text x="115" y="43">初始缺陷</text>
+    <text x="344" y="43">扩展早期</text>
+    <text x="573" y="43">扩展中期</text>
+    <text x="802" y="43">扩展后期</text>
+  </g>
+  <g fill="none" stroke="#61748a" stroke-width="2.5">
+    <path d="M209 35H247M238 27L247 35L238 43"/>
+    <path d="M438 35H476M467 27L476 35L467 43"/>
+    <path d="M667 35H705M696 27L705 35L696 43"/>
+  </g>
+  <g fill="#cee8e4" stroke="#007872" stroke-width="3.5">
+    <path transform="translate(344 168)" d="M-62 2Q-60 -21 -34 -23Q-22 -23 -17 -28Q1 -42 21 -31Q26 -24 43 -20Q69 -14 60 10Q50 34 30 30Q19 28 12 30Q-8 34 -20 30Q-32 28 -41 31Q-63 25 -62 2Z"/>
+    <path transform="translate(573 168)" d="M-79 -2C-79 -44 -33 -61 1 -61C45 -62 78 -40 79 -1C80 34 44 64 4 63C-35 63 -78 42 -79 -2Z"/>
+    <ellipse cx="802" cy="168" rx="98" ry="93"/>
+  </g>
+  <use href="#source" x="115" y="168"/>
+  <use href="#source" x="344" y="168"/>
+  <use href="#source" x="573" y="168"/>
+  <use href="#source" x="802" y="168"/>
+  <path d="M24 281H896" stroke="#d3dfdf" stroke-width="1.5"/>
+  <g font-size="20" fill="#1e354b">
+    <rect x="34" y="302" width="26" height="18" rx="3" stroke="#9d411d" stroke-width="2" fill="#f6bd82"/>
+    <text x="73" y="319">原来的缺陷</text>
+    <path d="M232 311H269" stroke="#007872" stroke-width="4"/>
+    <text x="280" y="319">当时的裂纹前缘</text>
+    <text x="883" y="319" text-anchor="end" fill="#53657a">同一比例 · 教学假设 · 各格间隔未定</text>
+  </g>
+</svg>

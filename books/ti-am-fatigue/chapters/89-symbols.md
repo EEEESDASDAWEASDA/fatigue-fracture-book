@@ -24,7 +24,7 @@
 | $da/dN,\Delta a$ | 裂纹增长率、一个区间的尺寸增量 | 米每循环、米，[端点差分](07-growth.md#rate) |
 | $C,m$ | Paris 系数、Paris 指数 | 系数的单位取决于所用速度和强度单位及指数，指数无量纲。[公式和算例](07-growth.md#paris) |
 | $s,v_n,\bar v_n,\Delta\ell_n$ | 沿前缘的位置、法向速度、区间平均法向速度、法向间距 | 可用毫米定位、纳米每循环报速度、微米报间距。[量距离](15-study.md#measure) |
-| $r_p^*,d_{\mathrm{col}},\eta$ | 循环塑性区尺寸、集束尺寸、伊塔表示二者之比 | 两个尺寸先统一单位。[比较尺度](11-evidence.md#zone) |
+| $r_{p,\mathrm{cyc}}$、$d_{\mathrm{col}}$、$\eta$ | 依次为循环塑性区尺寸、集束尺寸、前者除以后者的比值（伊塔） | 两个尺寸先统一单位。[比较尺度](11-evidence.md#zone) |
 | $A,B,P,\varphi,x,y$ | 长轴端、短轴端、移动点、椭圆参数角、两坐标 | [跟着 P 绕一圈](12-ellipse.md#angle) |
 | $a_0,c_0$ | 初始短、长半轴 | [轴端推进算例](12-ellipse.md#axis) |
 | $F,O,B,D,H$ | 待确定的函数、取向、相界、损伤、历程 | 只在[概念框架](14-local.md#feedback)里这样用，字母按本章语境解释 |

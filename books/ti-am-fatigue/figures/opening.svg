@@ -1,1 +1,40 @@
-<svg width="880" height="320" viewBox="0 0 880 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="一轮载荷中重新张开的部分" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round"><title>一轮载荷中重新张开的部分</title><defs><marker id="m007872" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L2 5Z" fill="#007872"/></marker><marker id="mbd4a21" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L2 5Z" fill="#bd4a21"/></marker><marker id="m365da6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L2 5Z" fill="#365da6"/></marker><marker id="m1e354b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L2 5Z" fill="#1e354b"/></marker><marker id="m61748a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10L2 5Z" fill="#61748a"/></marker><pattern id="f0" width="17" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><rect x="0" y="0" width="17" height="16" rx="0" fill="#cee8e4" stroke="none" stroke-width="2"/><path d="M2 8 L14 8" stroke="#007872" stroke-width="2.4" fill="none" /></pattern><pattern id="f1" width="17" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect x="0" y="0" width="17" height="16" rx="0" fill="#dce6f4" stroke="none" stroke-width="2"/><path d="M2 8 L14 8" stroke="#365da6" stroke-width="2.4" fill="none" /></pattern><pattern id="f2" width="17" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(79)"><rect x="0" y="0" width="17" height="16" rx="0" fill="#f9dfbe" stroke="none" stroke-width="2"/><path d="M2 8 L14 8" stroke="#bd4a21" stroke-width="2.4" fill="none" /></pattern><pattern id="f3" width="17" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(5)"><rect x="0" y="0" width="17" height="16" rx="0" fill="#dce6f4" stroke="none" stroke-width="2"/><path d="M2 8 L14 8" stroke="#365da6" stroke-width="2.4" fill="none" /></pattern><pattern id="f4" width="17" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-76)"><rect x="0" y="0" width="17" height="16" rx="0" fill="#cee8e4" stroke="none" stroke-width="2"/><path d="M2 8 L14 8" stroke="#007872" stroke-width="2.4" fill="none" /></pattern><pattern id="f5" width="17" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)"><rect x="0" y="0" width="17" height="16" rx="0" fill="#cee8e4" stroke="none" stroke-width="2"/><path d="M2 8 L14 8" stroke="#007872" stroke-width="2.4" fill="none" /></pattern></defs><rect x="0" y="0" width="880" height="320" rx="18" fill="#f8f8f4" stroke="none" stroke-width="2"/><rect x="167" y="60" width="484" height="85" rx="4" fill="#cee8e4" stroke="none" stroke-width="2"/><rect x="167" y="145" width="484" height="84" rx="4" fill="#f9dfbe" stroke="none" stroke-width="2"/><path d="M167 254 L776 254" stroke="#1e354b" stroke-width="2.5" fill="none" marker-end="url(#m1e354b)"/><path d="M167 254 L167 34" stroke="#1e354b" stroke-width="2.5" fill="none" marker-end="url(#m1e354b)"/><text x="78" y="33" font-size="21" font-weight="500" fill="#1e354b" text-anchor="middle">张开型 K</text><text x="148" y="66" font-size="20" font-weight="500" fill="#1e354b" text-anchor="end">峰值 10</text><path d="M167 60 L680 60" stroke="#61748a" stroke-width="2" fill="none" stroke-dasharray="7 6"/><text x="148" y="151" font-size="20" font-weight="500" fill="#1e354b" text-anchor="end">开口 6</text><path d="M167 145 L680 145" stroke="#61748a" stroke-width="2" fill="none" stroke-dasharray="7 6"/><text x="148" y="235" font-size="20" font-weight="500" fill="#1e354b" text-anchor="end">谷值 2</text><path d="M167 229 L680 229" stroke="#61748a" stroke-width="2" fill="none" stroke-dasharray="7 6"/><path d="M167 229Q270 229 350 145T522 60Q575 60 651 145" stroke="#1e354b" stroke-width="4" fill="none" /><ellipse cx="350" cy="145" rx="6" ry="6" fill="#bd4a21" stroke="#fff" stroke-width="1.5"/><path d="M704 64 L704 141" stroke="#007872" stroke-width="3" fill="none" marker-end="url(#m007872)" marker-start="url(#m007872)"/><text x="776" y="95" font-size="20" font-weight="500" fill="#007872" text-anchor="middle">有效范围</text><text x="776" y="122" font-size="24" font-weight="500" fill="#007872" text-anchor="middle">4</text><text x="485" y="194" font-size="20" font-weight="500" fill="#bd4a21" text-anchor="middle">尚未完全张开</text><text x="770" y="291" font-size="20" font-weight="500" fill="#1e354b" text-anchor="middle">循环进程</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="348" viewBox="0 0 880 348" role="img" aria-labelledby="ot od" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <title id="ot">重新加力时，从开口水平到峰值还剩多少</title>
+  <desc id="od">教学假设。张开型应力强度因子从谷值 2 增至峰值 10，在 6 处达到开口判据。名义范围 8，按开口修正估计的有效范围为 4。单位均为兆帕乘根号米。</desc>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#1e354b"/></marker>
+  </defs>
+  <rect width="880" height="348" rx="18" fill="#f8f8f4"/>
+  <g font-size="21" fill="#1e354b">
+    <text x="28" y="34" font-weight="600">张开型 K（MPa√m）</text>
+    <text x="844" y="34" text-anchor="end" fill="#53657a" font-size="19">教学假设</text>
+    <rect x="156" y="69" width="470" height="92" fill="#cee8e4"/>
+    <rect x="156" y="161" width="470" height="92" fill="#f9dfbe"/>
+    <path d="M156 282V51M156 282H652" fill="none" stroke="#1e354b" stroke-width="2.5" marker-end="url(#head)"/>
+    <path d="M156 69H667M156 161H667M156 253H626" stroke="#61748a" stroke-width="1.6" stroke-dasharray="6 6"/>
+    <g text-anchor="end">
+      <text x="136" y="76">峰值 10</text>
+      <text x="136" y="168">开口 6</text>
+      <text x="136" y="260">谷值 2</text>
+    </g>
+    <path d="M156 253C267 253 303 213 391 161S515 69 626 69" fill="none" stroke="#1e354b" stroke-width="4"/>
+    <g stroke="#fff" stroke-width="2">
+      <circle cx="156" cy="253" r="6" fill="#1e354b"/>
+      <circle cx="391" cy="161" r="8" fill="#bd4a21"/>
+      <circle cx="626" cy="69" r="6" fill="#1e354b"/>
+    </g>
+    <path d="M391 149V114H366" stroke="#bd4a21" stroke-width="2" fill="none"/>
+    <text x="180" y="120" fill="#8b381a" font-weight="600">达到开口判据</text>
+    <text x="430" y="222" fill="#833d1d">低于开口水平</text>
+    <path d="M670 69H682V161H670" fill="none" stroke="#007872" stroke-width="3"/>
+    <g text-anchor="middle" fill="#006659" font-weight="600">
+      <text x="770" y="105">有效范围</text>
+      <text x="770" y="139" font-size="24">10 − 6 = 4</text>
+    </g>
+    <g text-anchor="middle" fill="#365da6">
+      <text x="770" y="211">名义范围</text>
+      <text x="770" y="243" font-size="23">10 − 2 = 8</text>
+    </g>
+    <text x="391" y="322" text-anchor="middle">时间向右，只画重新加力的过程</text>
+  </g>
+</svg>

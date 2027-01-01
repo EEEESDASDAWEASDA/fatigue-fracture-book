@@ -9,6 +9,7 @@
 | [原子](01-metal.md#grain) | atom | 组成金属的微小建筑块。 |
 | [晶体](01-metal.md#grain) | crystal | 内部粒子按有规律的格架重复排列的固体。 |
 | [晶格](01-metal.md#grain) | lattice | 描述晶体重复排列的空间格架。 |
+| [晶格轴](01-metal.md#grain) | crystallographic axis | 固定在原子格架上的参考方向，格架一转，这些方向也跟着转。 |
 | [晶粒](01-metal.md#grain) | grain | 像广场上一块砖缝朝向基本一致的区域。 |
 | [晶界](01-metal.md#grain) | grain boundary | 相邻两块晶粒之间，原子排列需要过渡的地方。 |
 | [晶体取向](01-metal.md#grain) | 晶粒取向、晶格取向、crystallographic orientation | 一块晶体内部的格架，相对于试样各个方向怎样摆放。 |
@@ -33,20 +34,24 @@
 | 回到讲解 | 常见写法 | 一句话记忆 |
 |---|---|---|
 | [牌号](02-printing.md#grades) | 合金牌号、alloy designation | 一种材料的标准名称，不能独自说明它后来怎样加热或冷却。 |
+| [微观组织](02-printing.md#grades) | 显微组织、microstructure | 把材料内部各部分放大，能看到它们各有多大、什么形状、怎样排在一起。 |
 | [TA15](02-printing.md#grades) | Ti-6.5Al-2Zr-1Mo-1V、Ti-6.5Al-2Zr-Mo-V | 以六方排列的钛基相为主，王晓波两篇研究所用的近 α 钛合金体系。 |
 | [TC4](02-printing.md#grades) | Ti-6Al-4V、Ti6Al4V、Ti64 | 以钛为主，名义上约含百分之六铝和百分之四钒的合金。 |
 | [TC11](02-printing.md#grades) | Ti-6.5Al-3.5Mo-1.5Zr-0.3Si | 含铝、钼、锆、硅的钛合金，常用来研究片层方向的影响。 |
 | [增材制造](02-printing.md#process) | AM、Additive Manufacturing | 按设计一层层添料，把零件做出来。 |
 | [熔池](02-printing.md#process) | melt pool | 热源附近暂时熔成液体的那一小汪材料。 |
+| [熔道](02-printing.md#process) | melt track | 热源向前移，熔化的金属在后面凝固成的一道印迹。 |
 | [定向能量沉积](02-printing.md#process) | DED、Directed Energy Deposition、L-DED、LDED | 把粉末或金属丝送到正在加热熔化的位置，边送边长。 |
 | [激光粉末床熔融](02-printing.md#process) | LPBF、L-PBF、laser powder bed fusion | 先铺一层金属粉，再用激光按图形逐处熔化。 |
 | [选区激光熔化](02-printing.md#process) | SLM、Selective Laser Melting | 在铺好的粉末上选定位置用激光熔化，常见旧名称。 |
 | [电子束粉床熔融](02-printing.md#process) | EB-PBF | 先铺粉，再用电子束按指定图案熔化。 |
 | [电弧增材](02-printing.md#process) | 电弧增材制造、WAAM、Wire Arc Additive Manufacturing | 用高温电弧熔化送来的金属丝，像堆焊那样一层层长高。 |
-| [成形方向](02-printing.md#process) | 沉积方向、堆高方向、build direction | 零件一层层堆高时由底到顶的方向。 |
+| [成形方向](02-printing.md#process) | 堆高方向、build direction | 零件一层层堆高时由底到顶的方向。 |
 | [柱状晶](02-printing.md#columns) | columnar grain | 形状像长柱的晶粒，横切和纵切看起来会很不一样。 |
-| [原始 β 柱状晶](02-printing.md#columns) | 原始β柱状晶、原始 β 晶粒、prior beta grain | 高温时形成的长柱形晶粒，冷下来后内部还会分成许多片层。 |
+| [原始 β 晶粒](02-printing.md#columns) | 原始β晶粒、prior beta grain | 把今天的组织往回追，找出高温时一颗 β 晶体占过的范围。它可能长得像柱子，也可能不长。 |
+| [原始 β 柱状晶](02-printing.md#columns) | 原始β柱状晶、prior columnar beta grain | 高温时形成的长柱形晶粒，冷下来后内部还会分成许多片层。 |
 | [外延生长](02-printing.md#columns) | epitaxial growth | 新凝固的晶体顺着底下已有的原子格架继续生长。 |
+| [温度梯度](02-printing.md#columns) | temperature gradient | 在一个位置，往哪个方向温度升得最快，沿那个方向每单位距离会升高多少。 |
 | [α 片层](02-printing.md#laths) | α片层、alpha lamella、alpha lath | 组织里薄片状的六方钛基相，像一张薄纸。 |
 | [片层集束](02-printing.md#laths) | α 片层集束、α 集束、colony | 相近朝向的一簇薄片，像一沓摆向相近的纸。 |
 | [网篮组织](02-printing.md#laths) | basketweave | 许多组细片彼此穿插，看着像编篮子的篾条。 |
@@ -113,7 +118,8 @@
 | [裂尖](05-surface.md#origin) | 裂纹尖端、crack tip | 从一个切面看，裂缝结束的尖端。 |
 | [裂纹前缘](05-surface.md#origin) | 前缘、crack front | 已经裂开与尚未裂开的材料之间的一条边界。 |
 | [海滩纹](05-surface.md#marks) | 贝壳纹、beach marks | 断面上能提示不同时期裂纹位置的弧线，一道间隔可能包含许多轮加载。 |
-| [标记带](05-surface.md#marks) | 标记线、marker band | 特定加载过程可能留下的带状痕迹。量距离时先选同一侧的边。 |
+| [标记带](05-surface.md#marks) | marker band | 特定加载过程可能留下的带状痕迹。量距离时先选同一侧的边。 |
+| [标记线](05-surface.md#marks) | marker line | 一组载荷留下的可辨细线，或从带状痕迹选出的一条边。相邻两带要选对应的边。 |
 | [疲劳条带](05-surface.md#marks) | 疲劳条纹、fatigue striations | 放大才容易看见的细纹，需要验证能不能按一条一轮计数。 |
 | [放射纹](05-surface.md#marks) | 放射状纹路、radial marks | 像车轮辐条那样从起裂区向外散开的纹路。与横着排开的显微细条带要分开看。 |
 | [鱼眼区](05-surface.md#marks) | 鱼眼、fish-eye | 内部起裂点周围的一片近圆形区域，外边界未必对应一次加载事件。 |
@@ -174,7 +180,8 @@
 | [连续切片](08-methods.md#tomography) | serial sectioning | 逐层去除材料并记录每层的样子，借此重建内部。 |
 | [配准](08-methods.md#tomography) | 空间配准、registration | 找到不同图上的共同位置，让它们在同一套坐标中对齐。 |
 | [有限元](08-methods.md#model) | 有限元法、FEM、finite element method | 把复杂物体分成小块，要求相邻块变形和受力相互协调，再合起来计算。 |
-| [晶体塑性](08-methods.md#model) | 晶体塑性有限元、CPFEM、crystal plasticity | 让各处晶体按自己的方向和滑动阻力来变形的模型。 |
+| [晶体塑性](08-methods.md#model) | crystal plasticity | 让各处晶体按自己的方向和滑动阻力来变形的模型。 |
+| [晶体塑性有限元](08-methods.md#model) | CPFEM、crystal plasticity finite element method | 把工件分成许多小块，由各块的晶格方向和滑动难易计算整体与局部变形的一种方法。 |
 | [相场](08-methods.md#model) | 相场法、phase field | 用一张随位置变化的数值图描述完好到开裂的过渡，并计算它怎样发展。 |
 
 ## 王晓波怎样追踪一整条裂纹 {#group-9}
@@ -188,6 +195,7 @@
 | [转折点](09-wang.md#finding) | 拐点 | 这里指一条拟合曲线改变斜率的位置，与裂纹慢到几乎不长的门槛值不同。 |
 | [柱状晶界](09-wang.md#boundary) | 柱界、柱状晶晶界 | 相邻两根大柱子之间的分界。孔壁旁小晶体的边界属于另一个尺度。 |
 | [平均粗糙度](09-wang.md#roughness) | R_a、轮廓算术平均偏差 | 沿一条测量线，表面轮廓偏离平均线的距离取平均。凸起和凹下都按正距离计。 |
+| [截止波长](09-wang.md#roughness) | cutoff wavelength | 测表面起伏时，用来区分较细的纹路和较长波浪的一把长度尺。 |
 | [维氏硬度](09-wang.md#hardness) | HV、Vickers hardness | 用金刚石小方锥压出痕迹。同样的试验力下，压痕越小，材料越硬。 |
 | [弹性模量](09-wang.md#hardness) | 杨氏模量 | 在这里指单轴拉伸时，材料在可恢复的直线段内有多难拉长。 |
 | [屈服强度](09-wang.md#hardness) | yield strength | 开始明显留下永久变形时对应的应力，要按规定的试验判据确定。 |
@@ -205,6 +213,7 @@
 | [分叉](10-grains.md#interface) | 裂纹分叉、branching | 一条裂纹向前发展时分成几条支路。 |
 | [二次裂纹](10-grains.md#interface) | secondary crack | 主裂纹附近另外出现的小裂纹。 |
 | [桥联](10-grains.md#shield) | 裂纹桥联、bridging | 已开裂区域之间仍有一段材料像小桥一样连接两侧并传力。 |
+| [裂纹连通](10-grains.md#shield) | 裂纹并合、crack coalescence | 原来分开的裂缝长到一起，形成连通的裂开区域。 |
 | [屏蔽](10-grains.md#shield) | 裂尖屏蔽、shielding | 某种局部作用使裂尖实际感到的开裂作用减弱。 |
 
 ## 从单个片层集束到三维试样 {#group-11}
